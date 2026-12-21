@@ -1,109 +1,414 @@
 <!DOCTYPE html>
 <html lang="fr">
-<p>
-        <a href="index.html">← RETOUR À LA PAGE D'ACCUEIL</a>
-</p>
-  <hr>
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e98135">
+  <title>Première — Mathématiques</title>
 
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-5ZCFXRWZ');</script>
-<!-- End Google Tag Manager -->
-        
-    <meta charset="UTF-8">
-    <title>Premiere</title>
+  <!-- Google Tag Manager -->
+  <script>
+    (function(w,d,s,l,i) {
+      w[l]=w[l]||[];
+      w[l].push({'gtm.start': new Date().getTime(), event:'gtm.js'});
+      var f=d.getElementsByTagName(s)[0],
+          j=d.createElement(s),
+          dl=l!='dataLayer'?'&l='+l:'';
+      j.async=true;
+      j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+      f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-5ZCFXRWZ');
+  </script>
+  <!-- End Google Tag Manager -->
+
+  <style>
+    :root {
+      --ink: #26313a;
+      --navy: #45301f;
+      --orange: #e98135;
+      --paper: #fbf7f3;
+      --line: #eadfd5;
+      --gold: #f2c46d;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    a {
+      color: #a64e18;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: #62300f;
+    }
+
+    .top {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px 24px;
+    }
+
+    .back {
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+    }
+
+    header {
+      background: var(--orange);
+      color: white;
+    }
+
+    .header-inner {
+      max-width: 1000px;
+      margin: auto;
+      padding: 30px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .hero {
+      padding: 10px 0;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.17em;
+      font-size: 0.75rem;
+      color: #fff3e8;
+      font-weight: 700;
+      margin: 0 0 8px;
+    }
+
+    h1 {
+      font-size: clamp(2.5rem, 7vw, 4.7rem);
+      line-height: 1.04;
+      margin: 0;
+      letter-spacing: -0.05em;
+    }
+
+    .hero p:last-child {
+      color: #fff8f1;
+      margin: 15px 0 0;
+      font-size: 1.08rem;
+    }
+
+    .header-portraits {
+      display: flex;
+      flex: 1;
+      justify-content: space-around;
+      gap: 12px;
+    }
+
+    .header-person {
+      width: 92px;
+      text-align: center;
+      color: white;
+      font-size: 0.72rem;
+      line-height: 1.25;
+      font-weight: 650;
+    }
+
+    .header-person img {
+      display: block;
+      width: 82px;
+      height: 82px;
+      margin: 0 auto 7px;
+      border: 2px solid #ffffffb8;
+      border-radius: 14px;
+      object-fit: cover;
+      object-position: top;
+    }
+
+    .header-person span {
+      display: block;
+      margin-top: 3px;
+      color: #fff3e8;
+      font-weight: 500;
+    }
+
+    .wrap {
+      max-width: 1000px;
+      margin: -20px auto 60px;
+      padding: 0 24px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 26px 30px;
+      margin: 18px 0;
+      box-shadow: 0 8px 26px #432b160a;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      margin: 0 0 16px;
+      color: var(--navy);
+    }
+
+    h3 {
+      font-size: 1.05rem;
+      margin: 0 0 7px;
+      color: var(--navy);
+    }
+
+    .exam {
+      border-left: 5px solid var(--orange);
+      background: #fff8f1;
+    }
+
+    .exam p {
+      margin: 8px 0;
+    }
+
+    .notice {
+      border-left: 5px solid var(--gold);
+      background: #fffaf0;
+    }
+
+    .notice p {
+      margin: 8px 0;
+    }
+
+    .notice h2 {
+      color: #704b18;
+    }
+
+    .pill {
+      display: inline-block;
+      background: #fff0d2;
+      color: #704b18;
+      border-radius: 99px;
+      padding: 3px 10px;
+      font-size: 0.78rem;
+      font-weight: 750;
+      margin-bottom: 8px;
+    }
+
+    .doclink {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #fff0e3;
+      border-radius: 9px;
+      padding: 10px 14px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .sessions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0 28px;
+    }
+
+    .session {
+      padding: 10px 0;
+      border-bottom: 1px solid #f0e9e3;
+      margin: 0;
+    }
+
+    .date {
+      font-weight: 750;
+      color: #28704f;
+    }
+
+    .session:nth-child(even) .date {
+      color: #7050a0;
+    }
+
+    footer {
+      text-align: center;
+      color: #75685d;
+      font-size: 0.9rem;
+      margin: 24px 0 0;
+    }
+
+    @media (max-width: 650px) {
+      .header-inner {
+        padding: 24px 18px;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .header-portraits {
+        width: 100%;
+        justify-content: space-between;
+      }
+
+      .header-person {
+        width: 31%;
+      }
+
+      .header-person img {
+        width: 70px;
+        height: 70px;
+      }
+
+      .wrap {
+        padding: 0 14px;
+      }
+
+      .card {
+        padding: 21px 19px;
+      }
+
+      .sessions {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+    }
+  </style>
 </head>
+
 <body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript>
+    <iframe
+      src="https://www.googletagmanager.com/ns.html?id=GTM-5ZCFXRWZ"
+      height="0"
+      width="0"
+      style="display:none;visibility:hidden">
+    </iframe>
+  </noscript>
+  <!-- End Google Tag Manager (noscript) -->
 
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5ZCFXRWZ"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
+  <nav class="top">
+    <a class="back" href="index.html">← Retour à la page d’accueil</a>
+  </nav>
 
-    <h1 style="text-align:center;>"Classe de Premiere</h1>
+  <header>
+    <div class="header-inner">
+      <div class="hero">
+        <p class="eyebrow">Cours &amp; ressources</p>
+        <h1>Première</h1>
+        <p>Mathématiques</p>
+      </div>
 
-    <h3>Prochain DS : le lundi 4 Janvier 2027  (2h) </h3>
-    <p>à réviser: TOUT le chapitre 3 (Suites)+ proba et 2nd degré. Devoir sur le même modèle que celui du 5 décembre </p>
+      <div class="header-portraits">
+        <div class="header-person">
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/%CE%94%CE%B9%CF%8C%CF%86%CE%B1%CE%BD%CF%84%CE%BF%CF%82_-_Diophantos_-_%D0%94%D0%98%D0%9E%D0%A4%D0%90%D0%9D%D0%A2.jpg"
+            alt="Portrait de Diophante d’Alexandrie">
+          <b>Diophante</b>
+          <span>IIIe siècle</span>
+        </div>
 
-    <hr>
-            <h3><span style="color: red;">Facultatif : devoir "maison" à rendre au plus tard le 4 Janvier 2027 (jour du devoir de "rattrapage").</span></h3>
-             <a href="documents-premiere/DM_suites.pdf" target="_blank">
-            📄 DM2 (le corrigé est dans les documents)
-               </a> 
+        <div class="header-person">
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Pierre_de_Fermat.jpg"
+            alt="Portrait de Pierre de Fermat">
+          <b>Pierre de Fermat</b>
+          <span>1601–1665</span>
+        </div>
 
-        <h3>Facultatif: devoir "maison" à rendre au plus tard le 4/1/27 </h3>
-            <p> Vous pouvez traiter un ou plusieurs exercices. Le but est de s'entrainer 
-                    à résoudre et à rédiger des exercices parfois plus difficiles ou de 
-                    s'exercer pour un futur devoir. Les copies rendues ne seront pas notées 
-                    mais pourront faire l'objet d'une note "bonus" (13/20 correspondant à +3) 
-                    permettant d'augmenter (un peu seulement) votre moyenne trimestrielle.</p>
-            
-<hr>
-    <p>
-        <a href="documents-premiere.html">DOCUMENTS→</a>
-    </p>
-<hr>
+        <div class="header-person">
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Friedrich_Gauss.jpg"
+            alt="Portrait de Carl Friedrich Gauss">
+          <b>C. F. Gauss</b>
+          <span>1777–1855</span>
+        </div>
+      </div>
+    </div>
+  </header>
 
-<h3>Message à l'attention des élèves:</h3>
+  <main class="wrap">
+    <section class="card exam">
+      <h2>Prochain devoir surveillé</h2>
+      <p><strong>Lundi 4 janvier 2027 · 2 h</strong></p>
+      <p>
+        À réviser : tout le chapitre 3 (suites), les probabilités et le second
+        degré. Le devoir sera sur le même modèle que celui du 5 décembre.
+      </p>
+    </section>
 
-<hr>
+    <section class="card notice">
+      <span class="pill">Facultatif · à rendre au plus tard le 4 janvier 2027</span>
+      <h2>Devoirs maison</h2>
+      <p>
+        <a
+          class="doclink"
+          href="documents-premiere/DM_suites.pdf"
+          target="_blank"
+          rel="noopener">
+          📄 DM2 — le corrigé se trouve dans les documents
+        </a>
+      </p>
+      <p>
+        Vous pouvez traiter un ou plusieurs exercices. Le but est de s’entraîner
+        à résoudre et à rédiger des exercices parfois plus difficiles ou de se
+        préparer pour un futur devoir. Les copies rendues ne seront pas notées,
+        mais pourront faire l’objet d’une note « bonus » (13/20 correspondant
+        à +3) permettant d’augmenter un peu votre moyenne trimestrielle.
+      </p>
+    </section>
 
+    <section class="card">
+      <h2>Documents</h2>
+      <a class="doclink" href="documents-premiere.html">
+        Consulter les documents de Première →
+      </a>
+    </section>
 
-<h3>Séances passées:</h3>
+    <section class="card">
+      <h2>Message à l’attention des élèves</h2>
+      <p>Aucun message pour le moment.</p>
+    </section>
 
-<p> <span style="color: #28704F; text-decoration: underline;">jeudi 10/12</span>: f'(a), f(a), équation de la tangente à partir d'un graphique. </p>
+    <section class="card">
+      <h2>Séances passées</h2>
 
-<p> <span style="color: #7050A0; text-decoration: underline;">lundi 7/12</span>: correction DS suites; nb dérivé </p>
+      <div class="sessions">
+        <p class="session"><span class="date">Jeudi 10/12</span> · f′(a), f(a), équation de la tangente à partir d’un graphique</p>
+        <p class="session"><span class="date">Lundi 7/12</span> · Correction du DS sur les suites ; nombre dérivé</p>
+        <p class="session"><span class="date">Jeudi 3/12</span> · Exercices et corrigé ; dérivation (1)</p>
+        <p class="session"><span class="date">Lundi 30/11</span> · Nombre dérivé</p>
+        <p class="session"><span class="date">Jeudi 26/11</span> · Dérivation : taux d’accroissement</p>
+        <p class="session"><span class="date">Lundi 23/11</span> · Révisions sur les suites</p>
+        <p class="session"><span class="date">Jeudi 19/11</span> · Sommes de suites « arithmétiques »</p>
+        <p class="session"><span class="date">Lundi 16/11</span> · Suites arithmétiques</p>
+        <p class="session"><span class="date">Jeudi 12/11</span> · Exercices sur les suites</p>
+        <p class="session"><span class="date">Lundi 9/11</span> · DS de probabilités (1 h) ; exercices sur les suites</p>
+        <p class="session"><span class="date">Jeudi 5/11</span> · Interrogation sur le second degré ; suites (1) ; exercices 1 et 2 à finir</p>
+        <p class="session"><span class="date">Lundi 2/11</span> · Correction d’exercices de probabilités et de second degré ; automatismes</p>
+        <p class="session"><span class="date">Jeudi 15/10</span> · Correction d’exercices de probabilités ; résolution d’inéquations quotient avec du second degré</p>
+        <p class="session"><span class="date">Lundi 12/10</span> · Probabilités ; indépendance ; exercices de la fiche</p>
+        <p class="session"><span class="date">Jeudi 8/10</span> · Correction d’exercices de probabilités ; indépendance de deux événements</p>
+        <p class="session"><span class="date">Lundi 5/10</span> · Automatismes ; début du chapitre 2 ; correction des exercices cherchés en classe (1, 2, 3 et 4) ; rappel de la formule P(A ∪ B)</p>
+        <p class="session"><span class="date">Jeudi 24/9</span> · Contrôle ; correction de la fiche : exercices 4c), 6, 8 et 9</p>
+        <p class="session"><span class="date">Lundi 21/9</span> · Correction de l’interrogation n°1 ; équation paramétrique ; signe du trinôme ; exercice 5</p>
+        <p class="session"><span class="date">Jeudi 17/9</span> · Canonisation et résolution du cas général ; correction de l’exercice 2 ; exercices 3 et 4</p>
+        <p class="session"><span class="date">Lundi 14/9</span> · Correction de l’exercice 1 ; passage de la Patrouille de France (séance raccourcie) ; interrogation</p>
+        <p class="session">
+          <span class="date">Jeudi 10/9</span> · Automatismes ; forme canonique (trois méthodes) ; résolution d’équation du second degré à partir de la forme canonique ; correction d’exercice.
+          <a href="documents-premiere/jeudi10septembre.jpeg" target="_blank" rel="noopener">
+            📄 Exercice à faire pour le 10/9
+          </a>
+        </p>
+        <p class="session"><span class="date">Lundi 7/9</span> · Automatismes ; troisième méthode de la forme canonique ; équation « forme canonique = 0 »</p>
+        <p class="session"><span class="date">Jeudi 3/9</span> · Présentation de l’année, DS et interrogations ; distribution du chapitre 1 (second degré : cours et exercices) ; coefficients a, b et c ; formes développée et canonique</p>
+      </div>
+    </section>
 
-<p> <span style="color: #28704F; text-decoration: underline;">jeudi 3/12</span>: exercices + corrigé / dérivation(1) </p>
-
-<p> <span style="color: #7050A0; text-decoration: underline;">lundi 30/11</span>: nb dérivé </p>
-
-<p> <span style="color: #28704F; text-decoration: underline;">jeudi 26/11</span>: dérivation: taux d'accroissement </p>
-
-<p> <span style="color: #7050A0; text-decoration: underline;">lundi 23/11</span>: suites révisions </p>
-
-<p> <span style="color: #28704F; text-decoration: underline;">jeudi 19/11</span>: suites sommes "arithmétiques" </p>
-
-<p> <span style="color: #7050A0; text-decoration: underline;">lundi 16/11</span>: suites aritmétiques </p>
-
-<p> <span style="color: #28704F; text-decoration: underline;">jeudi 12/11</span>: ex suites </p>
-
-<p> <span style="color: #7050A0; text-decoration: underline;">lundi 9/11</span>: DS (proba) 1h; ex suites </p>
-
-<p> <span style="color: #28704F; text-decoration: underline;">jeudi 5/11</span>: Interrogation 2nde degré; Suites (1); ex 1 et 2 à finir </p>
-
-<p> <span style="color: #7050A0; text-decoration: underline;">lundi 2/11</span>: Correction exercices proba; correction exercices 2nd degré; automatisme </p>
-
-<p> <span style="color: #28704F; text-decoration: underline;">jeudi 15/10</span>: Correction exercices proba; résolution inéquation quotient avec du 2nd degré </p>
-
-<p> <span style="color: #7050A0; text-decoration: underline;">lundi 12/10</span>: Probabilités; indépendance; résolution des exercices de la fiche </p>
-
-<p> <span style="color: #28704F; text-decoration: underline;">jeudi 8/10</span>: Correction exercices proba; indépendance de 2 evts </p>
-
-<p> <span style="color: #7050A0; text-decoration: underline;">lundi 5/10</span>: Automatisme; début du chapitre 2; correction d'ex cherchés en classe (1, 2, 3 et 4); rappel de la formule P(AuB) </p>
-
-<p> <span style="color: #28704F; text-decoration: underline;">jeudi 24/9</span>: Contrôle; correction de la fiche ex 4c), 6, 8 et 9 </p>
-
-<p> <span style="color: #7050A0; text-decoration: underline;">lundi 21/9</span>: Correction interro n°1; correction a) et b) ex équation paramétrique; signe du trinôme; ex 5 </p>
-
-<p> <span style="color: #28704F; text-decoration: underline;">jeudi 17/9</span>: Canonisation et résolution cas général; correction ex 2; ex 3; début ex 4 </p>
-
-<p> <span style="color: #7050A0; text-decoration: underline;">lundi 14/9</span>: Correction ex1; passage de la patrouille de France (séance raccourcie); interrogation;</p>
-
-<p> <span style="color: #28704F; text-decoration: underline;">jeudi 10/9</span>: Automatisme; forme canonique 3 méthodes, résolution d'équation du 2nd degré à partir de la forme canonique; correction d'exercice
-    <a href="documents-premiere/jeudi10septembre.jpeg" target="_blank"></a>
-    📄 exercice à faire pour le 10/9
-</p>
-
-<p> <span style="color: #7050A0; text-decoration: underline;">lundi 7/9</span>: Automatisme; forme canonique 3ème méthode; équation forme canonique = 0</p>
-
-<p> <span style="color: #28704F; text-decoration: underline;">jeudi 3/9</span>: Présentation du déroulé de l'année, DS, interrogation, etc... Distribution du chapitre 1 (Second degré cours+exercices). Exercice sur les coefficients a, b et c, forme développée et canonique </p>
-
-            
+    <footer>Mathématiques · Classe de Première</footer>
+  </main>
 </body>
 </html>
