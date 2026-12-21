@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#e98135">
-  <title>Première — Mathématiques</title>
+  <title>Première — Spécialité Mathématiques</title>
 
   <!-- Google Tag Manager -->
   <script>
@@ -71,16 +71,16 @@
     }
 
     .header-inner {
-      max-width: 1000px;
+      max-width: 1100px;
       margin: auto;
       padding: 30px 24px;
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 24px;
+      gap: 30px;
     }
 
     .hero {
+      flex: 0 0 37%;
       padding: 10px 0;
     }
 
@@ -94,7 +94,7 @@
     }
 
     h1 {
-      font-size: clamp(2.5rem, 7vw, 4.7rem);
+      font-size: clamp(2.5rem, 5vw, 4.2rem);
       line-height: 1.04;
       margin: 0;
       letter-spacing: -0.05em;
@@ -102,7 +102,7 @@
 
     .hero p:last-child {
       color: #fff8f1;
-      margin: 15px 0 0;
+      margin: 12px 0 0;
       font-size: 1.08rem;
     }
 
@@ -110,32 +110,34 @@
       display: flex;
       flex: 1;
       justify-content: space-around;
-      gap: 12px;
+      align-items: flex-start;
+      gap: 22px;
     }
 
     .header-person {
-      width: 92px;
+      flex: 1;
+      max-width: 135px;
       text-align: center;
       color: white;
-      font-size: 0.72rem;
+      font-size: 0.8rem;
       line-height: 1.25;
       font-weight: 650;
     }
 
     .header-person img {
       display: block;
-      width: 82px;
-      height: 82px;
-      margin: 0 auto 7px;
+      width: 112px;
+      height: 112px;
+      margin: 0 auto 8px;
       border: 2px solid #ffffffb8;
-      border-radius: 14px;
+      border-radius: 16px;
       object-fit: cover;
       object-position: top;
     }
 
     .header-person span {
       display: block;
-      margin-top: 3px;
+      margin-top: 4px;
       color: #fff3e8;
       font-weight: 500;
     }
@@ -241,25 +243,34 @@
       margin: 24px 0 0;
     }
 
-    @media (max-width: 650px) {
+    @media (max-width: 700px) {
       .header-inner {
         padding: 24px 18px;
         flex-direction: column;
-        align-items: flex-start;
+        align-items: stretch;
+        gap: 20px;
+      }
+
+      .hero {
+        flex-basis: auto;
       }
 
       .header-portraits {
         width: 100%;
         justify-content: space-between;
+        gap: 8px;
       }
 
       .header-person {
         width: 31%;
+        max-width: none;
+        flex: 1;
+        font-size: 0.73rem;
       }
 
       .header-person img {
-        width: 70px;
-        height: 70px;
+        width: min(22vw, 96px);
+        height: min(22vw, 96px);
       }
 
       .wrap {
@@ -299,32 +310,32 @@
       <div class="hero">
         <p class="eyebrow">Cours &amp; ressources</p>
         <h1>Première</h1>
-        <p>Mathématiques</p>
+        <p>Spécialité mathématiques</p>
       </div>
 
       <div class="header-portraits">
         <div class="header-person">
           <img
-            src="https://commons.wikimedia.org/wiki/Special:FilePath/%CE%94%CE%B9%CF%8C%CF%86%CE%B1%CE%BD%CF%84%CE%BF%CF%82_-_Diophantos_-_%D0%94%D0%98%D0%9E%D0%A4%D0%90%D0%9D%D0%A2.jpg"
-            alt="Portrait de Diophante d’Alexandrie">
-          <b>Diophante</b>
-          <span>IIIe siècle</span>
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Leonhard_Euler.jpg"
+            alt="Portrait de Leonhard Euler">
+          <b>Leonhard Euler</b>
+          <span>1707–1783</span>
         </div>
 
         <div class="header-person">
           <img
-            src="https://commons.wikimedia.org/wiki/Special:FilePath/Pierre_de_Fermat.jpg"
-            alt="Portrait de Pierre de Fermat">
-          <b>Pierre de Fermat</b>
-          <span>1601–1665</span>
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Giuseppe_Peano.jpg"
+            alt="Portrait de Giuseppe Peano">
+          <b>Giuseppe Peano</b>
+          <span>1858–1932</span>
         </div>
 
         <div class="header-person">
           <img
-            src="https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Friedrich_Gauss.jpg"
-            alt="Portrait de Carl Friedrich Gauss">
-          <b>C. F. Gauss</b>
-          <span>1777–1855</span>
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Pythagoras_Philosophe_Grec._%28BM_1879%2C1213.119%29.jpg"
+            alt="Portrait de Pythagore">
+          <b>Pythagore</b>
+          <span>VIe siècle av. J.-C.</span>
         </div>
       </div>
     </div>
