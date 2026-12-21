@@ -1,114 +1,369 @@
 <!DOCTYPE html>
 <html lang="fr">
-<p>
-        <a href="index.html">← RETOUR À LA PAGE D'ACCUEIL</a>
-</p>
-  <hr>
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b46">
+  <title>Terminale — Mathématiques</title>
+  <style>
+    :root {
+      --ink: #172b3d;
+      --navy: #102b46;
+      --blue: #245b82;
+      --mint: #dff4ed;
+      --gold: #f2c46d;
+      --paper: #f5f8fa;
+      --line: #dce6ec;
+    }
 
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-5ZCFXRWZ');</script>
-<!-- End Google Tag Manager -->
-        
-    <meta charset="UTF-8">
-    <title>Terminale</title>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    a {
+      color: #17618a;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: #b36526;
+    }
+
+    .top {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px 24px;
+    }
+
+    .back {
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+    }
+
+    header {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(120deg, #102b46, #174d69);
+      color: white;
+    }
+
+    .hero {
+      max-width: 1000px;
+      margin: auto;
+      padding: 54px 24px 58px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.17em;
+      font-size: 0.75rem;
+      color: #b9dfdc;
+      font-weight: 700;
+      margin: 0 0 8px;
+    }
+
+    h1 {
+      font-size: clamp(2.5rem, 7vw, 4.7rem);
+      line-height: 1.04;
+      margin: 0;
+      letter-spacing: -0.05em;
+    }
+
+    .hero p:last-child {
+      color: #d8e8ed;
+      margin: 15px 0 0;
+      font-size: 1.08rem;
+    }
+
+    .math-art {
+      position: absolute;
+      right: max(4vw, calc((100vw - 1000px) / 2));
+      top: 50%;
+      transform: translateY(-50%);
+      width: 220px;
+      height: 190px;
+      opacity: 0.72;
+      color: #f5d28d;
+    }
+
+    .math-art svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .wrap {
+      max-width: 1000px;
+      margin: -20px auto 60px;
+      padding: 0 24px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 26px 30px;
+      margin: 18px 0;
+      box-shadow: 0 8px 26px #18354a0a;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      margin: 0 0 16px;
+      color: var(--navy);
+    }
+
+    h3 {
+      font-size: 1.05rem;
+      margin: 0 0 7px;
+      color: var(--navy);
+    }
+
+    .tasks {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .task {
+      background: #f4f8fa;
+      border-radius: 12px;
+      padding: 18px;
+      border-left: 4px solid #6aa99c;
+    }
+
+    .task p {
+      margin: 4px 0 0;
+    }
+
+    .notice {
+      border-left: 5px solid var(--gold);
+      background: #fffaf0;
+    }
+
+    .notice p {
+      margin: 8px 0;
+    }
+
+    .notice h2 {
+      color: #704b18;
+    }
+
+    .pill {
+      display: inline-block;
+      background: #fff0d2;
+      color: #704b18;
+      border-radius: 99px;
+      padding: 3px 10px;
+      font-size: 0.78rem;
+      font-weight: 750;
+      margin-bottom: 8px;
+    }
+
+    .doclink {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #eaf4f8;
+      border-radius: 9px;
+      padding: 10px 14px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .message {
+      background: var(--mint);
+      border-color: #c5e8dc;
+    }
+
+    .message h2 {
+      margin-bottom: 5px;
+    }
+
+    .sessions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0 28px;
+    }
+
+    .session {
+      padding: 10px 0;
+      border-bottom: 1px solid #edf1f3;
+      margin: 0;
+    }
+
+    .date {
+      font-weight: 750;
+      color: #286b58;
+    }
+
+    .session:nth-child(even) .date {
+      color: #7050a0;
+    }
+
+    footer {
+      text-align: center;
+      color: #647987;
+      font-size: 0.9rem;
+      margin: 24px 0 0;
+    }
+
+    @media (max-width: 650px) {
+      .hero {
+        padding: 42px 22px;
+      }
+
+      .math-art {
+        right: -55px;
+        opacity: 0.25;
+      }
+
+      .wrap {
+        padding: 0 14px;
+      }
+
+      .card {
+        padding: 21px 19px;
+      }
+
+      .tasks,
+      .sessions {
+        grid-template-columns: 1fr;
+      }
+
+      .sessions {
+        gap: 0;
+      }
+    }
+  </style>
 </head>
 <body>
+  <nav class="top">
+    <a class="back" href="index.html">← Retour à la page d’accueil</a>
+  </nav>
 
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5ZCFXRWZ"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
+  <header>
+    <div class="hero">
+      <p class="eyebrow">Cours & ressources</p>
+      <h1>Terminale</h1>
+      <p>Mathématiques · Informations et travail de la classe</p>
+    </div>
 
-    <h1 style="text-align:center;>"Classe de Seconde</h1>
+    <div class="math-art" aria-hidden="true">
+      <svg viewBox="0 0 220 190" fill="none">
+        <path d="M10 150H210M38 175V15" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M38 150C60 147 64 48 110 50s48 90 100 8" stroke="currentColor" stroke-width="3"/>
+        <circle cx="110" cy="50" r="5" fill="currentColor"/>
+        <text x="150" y="35" fill="currentColor" font-size="24">π</text>
+        <text x="48" y="30" fill="currentColor" font-size="19">f(x)</text>
+        <path d="M22 124l16 0M22 98l16 0M22 72l16 0M64 150v-8M90 150v-8M116 150v-8M142 150v-8" stroke="currentColor"/>
+      </svg>
+    </div>
+  </header>
 
-    <h3>Travail à faire pour le lundi 4/1</h3>
-    <p> Devoir Maison (facultatif) </p>
-    <hr>
-    <h3>Travail à faire pour le jeudi 7/1</h3>
-    <p> néant </p>
+  <main class="wrap">
+    <section class="card">
+      <h2>À venir</h2>
 
-    <hr>
+      <div class="tasks">
+        <article class="task">
+          <h3>Lundi 4 janvier</h3>
+          <p>Devoir maison facultatif.</p>
+        </article>
 
-    <h3>Prochain devoir: janvier 2027
-    <p> Chap 1 Arithmétique + Chapitre sur les complexes (point de vue algébrique); revoir tous les exercices des 2 fiches; retravailler les 2 DM.</p>
+        <article class="task">
+          <h3>Jeudi 7 janvier</h3>
+          <p>Rien à préparer.</p>
+        </article>
+      </div>
+    </section>
 
-    <hr>
+    <section class="card">
+      <h2>Prochain devoir · janvier 2027</h2>
+      <p>
+        Chapitre 1 : arithmétique et chapitre sur les nombres complexes
+        (point de vue algébrique). Revoir tous les exercices des deux fiches
+        et retravailler les deux devoirs maison.
+      </p>
+    </section>
 
-       <h3><span style="color: red;">Facultatif : devoir "maison" à rendre au plus tard le 4 Janvier 2027</span></h3>
-             <a href="documents-terminale/Devoir_Maison_Complexes.pdf" target="_blank">
-            📄 DM3 (révisions de trigo de 1ère + complexes point de vue géométrique)
+    <section class="card notice">
+      <span class="pill">Facultatif · à rendre au plus tard le 4 janvier 2027</span>
+      <h2>Devoir maison</h2>
+      <p>
+        <a class="doclink"
+           href="documents-terminale/Devoir_Maison_Complexes.pdf"
+           target="_blank"
+           rel="noopener">
+          📄 DM3 — Trigonométrie de Première et complexes (point de vue géométrique)
         </a>
-            <p> Vous pouvez traiter un ou plusieurs exercices. Le but est de s'entrainer 
-                    à résoudre et à rédiger des exercices parfois plus difficiles ou de 
-                    s'exercer pour un futur devoir. Les copies rendues ne seront pas notées 
-                    mais pourront faire l'objet d'une note "bonus" (12/20 correspondant à +2) 
-                    permettant d'augmenter (un peu seulement) votre moyenne trimestrielle.</p>
-<hr>
-    <p>
-        <a href="documents-terminale.html">DOCUMENTS→</a>
-    </p>
+      </p>
+      <p>
+        Vous pouvez traiter un ou plusieurs exercices. Le but est de s’entraîner
+        à résoudre et rédiger des exercices parfois plus difficiles ou de se
+        préparer pour un futur devoir. Les copies rendues ne seront pas notées,
+        mais pourront faire l’objet d’une note « bonus » (12/20 correspondant
+        à +2) permettant d’augmenter un peu votre moyenne trimestrielle.
+      </p>
+    </section>
 
-<hr>
+    <section class="card message">
+      <h2>À retenir</h2>
+      <p>Le prochain gros devoir surveillé aura lieu courant janvier, autour du 20 janvier 2027.</p>
+    </section>
 
-<h3>Message à l'attention des élèves: le prochain gros DS aura lieu courant janvier, autour du 20/1/27</h3>
+    <section class="card">
+      <h2>Documents</h2>
+      <a class="doclink" href="documents-terminale.html">
+        Consulter les documents de Terminale →
+      </a>
+    </section>
 
-<hr>
+    <section class="card">
+      <h2>Séances passées</h2>
 
+      <div class="sessions">
+        <p class="session"><span class="date">Jeudi 17/12</span> · Problème des sabliers / vidéo IA</p>
+        <p class="session"><span class="date">Lundi 14/12</span> · Interrogation coefficient de Bézout ; exercices sur les arguments</p>
+        <p class="session"><span class="date">Jeudi 10/12</span> · PGCD (fin des exercices)</p>
+        <p class="session"><span class="date">Lundi 7/12</span> · Coefficient de Bézout</p>
+        <p class="session"><span class="date">Jeudi 3/12</span> · Coefficient de Bézout</p>
+        <p class="session"><span class="date">Lundi 30/11</span> · DS de remplacement ; arguments ; vidéo sur Riemann</p>
+        <p class="session"><span class="date">Jeudi 26/11</span> · Correction : PGCD et démonstration du théorème d’Euclide</p>
+        <p class="session"><span class="date">Lundi 23/11</span> · Correction du DS ; complexes géométriques</p>
+        <p class="session"><span class="date">Jeudi 19/11</span> · Correction du DS1 ; algorithme d’Euclide pour la recherche du PGCD</p>
+        <p class="session"><span class="date">Lundi 16/11</span> · DS1</p>
+        <p class="session"><span class="date">Jeudi 12/11</span> · Exercices de révision ; PGCD</p>
+        <p class="session"><span class="date">Lundi 9/11</span> · Révisions pour le DS ; complexes géométriques, module (exercice 1 de la fiche)</p>
+        <p class="session"><span class="date">Jeudi 5/11</span> · Inverse modulo n ; équation modulaire</p>
+        <p class="session"><span class="date">Lundi 12/10</span> · Binôme de Newton ; triangle de Pascal ; exercices</p>
+        <p class="session"><span class="date">Jeudi 8/10</span> · Interrogation n°2</p>
+        <p class="session"><span class="date">Lundi 5/10</span> · Révision pour l’interrogation d’arithmétique ; correction d’exercices sur les complexes (module, quotient)</p>
+        <p class="session"><span class="date">Jeudi 1/10</span> · Fiches sur les congruences ; exercices, démonstration, chiffre des unités de 3⁵⁰…</p>
+        <p class="session"><span class="date">Jeudi 24/9</span> · Correction de l’exercice 11 (deux méthodes) ; symbole sigma</p>
+        <p class="session"><span class="date">Lundi 21/9</span> · Contrôle et cours (module) ; exercices</p>
+        <p class="session"><span class="date">Jeudi 17/9</span> · Correction des exercices</p>
+        <p class="session"><span class="date">Lundi 14/9</span> · Correction des exercices 1 à 4 ; cours (conjugué, définition et propriétés) ; exercice 5</p>
+        <p class="session"><span class="date">Jeudi 10/9</span> · Correction des exercices ; cours sur la division euclidienne</p>
+        <p class="session"><span class="date">Lundi 7/9</span> · Activité sur les nombres complexes (√−1) ; cours</p>
+        <p class="session"><span class="date">Jeudi 3/9</span> · Présentation de l’année, DS et interrogations ; distribution de la fiche 1 (divisibilité, division euclidienne : cours et exercices) ; exercices 1 et 2</p>
+      </div>
+    </section>
 
-<h3>Séances passées:</h3>
-
-<p><span style="color: #28704F; text-decoration: underline;">jeudi 17/12</span>: pb des sabliers / vidéo IA  </p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">lundi 14/12</span>: Interrogation coefficient Bézout; exercices arguments </p>
-
-<p><span style="color: #28704F; text-decoration: underline;">jeudi 10/12</span>: PGCD (fin des exercices) </p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">lundi 7/12</span>: coefficient Bézout </p>
-
-<p><span style="color: #28704F; text-decoration: underline;">jeudi 3/12</span>: coeff Bézout </p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">lundi 30/11</span>: DS remplacement + argument + vidéo Riemann </p>
-
-<p><span style="color: #28704F; text-decoration: underline;">jeudi 26/11</span>: correction ex pgcd démonstration thm Euclide </p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">lundi 23/11</span>: correction DS + cplx géom </p>
-
-<p><span style="color: #28704F; text-decoration: underline;">jeudi 19/11</span>: correction DS1; algorithme d'Euclide pour la recherche du PGCD </p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">lundi 16/11</span>: DS1 </p>
-
-<p><span style="color: #28704F; text-decoration: underline;">jeudi 12/11</span>: ex révision; PGCD </p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">lundi 9/11</span>: révisions pour le DS; cplx géom, module (ex 1 fiche) </p>
-
-<p><span style="color: #28704F; text-decoration: underline;">jeudi 5/11</span>: inverse modulo n; equation modulaire </p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">lundi 12/10</span>: Binôme de Newton; fiche sur le triangle de Pascal; exercices </p>
-
-<p><span style="color: #28704F; text-decoration: underline;">jeudi 8/10</span>: Interrogation n°2 </p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">lundi 5/10</span>: Révision pour l'interro d'Arithmétique; correction ex cplx (module, quotient) </p>
-
-<p><span style="color: #28704F; text-decoration: underline;">jeudi 1/10</span>: Fiches congruence; exercices 1, démonstration, chiffre des unités de 3^50, etc... </p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">jeudi 24/9</span>: Correction de exercice 11 (2 méthodes); symbole sigma </p>
-
-<p><span style="color: #28704F; text-decoration: underline;">lundi 21/9</span>: Contrôle + cours (module) et exercices </p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">jeudi 17/9</span>: Correction des exercices; </p>
-
-<p><span style="color: #28704F; text-decoration: underline;">lundi 14/9</span>: Correction ex 1, 2, 3 et 4; cours (conjugué, def + pptés) ex 5 </p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">jeudi 10/9</span>: Correction des exercices; cours division euclidienne</p>
-
-<p><span style="color: #28704F; text-decoration: underline;">lundi 7/9</span>: Activité sur les nbs complexes (sqrt(-1); cours </p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">jeudi 3/9</span>: Présentation du déroulé de l'année, DS, interrogation, etc... Distribution de la Fiche 1 (Divisibilité, Division Euclidienne cours+exercices). Exercices 1 et 2. </p>
-
+    <footer>Mathématiques · Classe de Terminale</footer>
+  </main>
 </body>
 </html>
