@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#2fc878">
   <title>Terminale — Option Maths Expertes</title>
+
   <style>
     :root {
       --ink: #172b3d;
@@ -50,16 +51,22 @@
     }
 
     header {
-      position: relative;
-      overflow: hidden;
       background: #2fc878;
       color: white;
     }
 
-    .hero {
+    .header-inner {
       max-width: 1000px;
       margin: auto;
-      padding: 54px 24px 58px;
+      padding: 30px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .hero {
+      padding: 10px 0;
     }
 
     .eyebrow {
@@ -82,6 +89,39 @@
       color: #f0fff6;
       margin: 15px 0 0;
       font-size: 1.08rem;
+    }
+
+    .header-portraits {
+      display: flex;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .header-person {
+      width: 92px;
+      text-align: center;
+      color: white;
+      font-size: 0.72rem;
+      line-height: 1.25;
+      font-weight: 650;
+    }
+
+    .header-person img {
+      display: block;
+      width: 82px;
+      height: 82px;
+      margin: 0 auto 7px;
+      border: 2px solid #ffffffb8;
+      border-radius: 14px;
+      object-fit: cover;
+      object-position: top;
+    }
+
+    .header-person span {
+      display: block;
+      margin-top: 3px;
+      color: #eafff2;
+      font-weight: 500;
     }
 
     .wrap {
@@ -195,41 +235,6 @@
       color: #7050a0;
     }
 
-    .portraits {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 16px;
-    }
-
-    .person {
-      overflow: hidden;
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      background: #f7fafb;
-    }
-
-    .person img {
-      display: block;
-      width: 100%;
-      height: 190px;
-      object-fit: cover;
-      object-position: top;
-    }
-
-    .person div {
-      padding: 13px 15px;
-    }
-
-    .person h3 {
-      margin: 0 0 3px;
-    }
-
-    .person p {
-      margin: 0;
-      color: #586d7b;
-      font-size: 0.92rem;
-    }
-
     footer {
       text-align: center;
       color: #647987;
@@ -238,8 +243,24 @@
     }
 
     @media (max-width: 650px) {
-      .hero {
-        padding: 42px 22px;
+      .header-inner {
+        padding: 24px 18px;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .header-portraits {
+        width: 100%;
+        justify-content: space-between;
+      }
+
+      .header-person {
+        width: 31%;
+      }
+
+      .header-person img {
+        width: 70px;
+        height: 70px;
       }
 
       .wrap {
@@ -251,13 +272,8 @@
       }
 
       .tasks,
-      .sessions,
-      .portraits {
+      .sessions {
         grid-template-columns: 1fr;
-      }
-
-      .person img {
-        height: 220px;
       }
 
       .sessions {
@@ -266,59 +282,49 @@
     }
   </style>
 </head>
+
 <body>
   <nav class="top">
     <a class="back" href="index.html">← Retour à la page d’accueil</a>
   </nav>
 
   <header>
-    <div class="hero">
-      <p class="eyebrow">Cours &amp; ressources</p>
-      <h1>Terminale</h1>
-      <p>Option Maths Expertes</p>
+    <div class="header-inner">
+      <div class="hero">
+        <p class="eyebrow">Cours &amp; ressources</p>
+        <h1>Terminale</h1>
+        <p>Option Maths Expertes</p>
+      </div>
+
+      <div class="header-portraits">
+        <div class="header-person">
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/%CE%94%CE%B9%CF%8C%CF%86%CE%B1%CE%BD%CF%84%CE%BF%CF%82_-_Diophantos_-_%D0%94%D0%98%D0%9E%D0%A4%D0%90%D0%9D%D0%A2.jpg"
+            alt="Portrait de Diophante d’Alexandrie">
+          <b>Diophante</b>
+          <span>IIIe siècle</span>
+        </div>
+
+        <div class="header-person">
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Pierre_de_Fermat.jpg"
+            alt="Portrait de Pierre de Fermat">
+          <b>Pierre de Fermat</b>
+          <span>1601–1665</span>
+        </div>
+
+        <div class="header-person">
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Friedrich_Gauss.jpg"
+            alt="Portrait de Carl Friedrich Gauss">
+          <b>C. F. Gauss</b>
+          <span>1777–1855</span>
+        </div>
+      </div>
     </div>
   </header>
 
   <main class="wrap">
-    <section class="card">
-      <h2>Quelques grands mathématiciens</h2>
-
-      <div class="portraits">
-        <article class="person">
-          <img
-            src="https://commons.wikimedia.org/wiki/Special:FilePath/Diophantus.jpg"
-            alt="Portrait de Diophante d’Alexandrie"
-            loading="lazy">
-          <div>
-            <h3>Diophante d’Alexandrie</h3>
-            <p>IIIe siècle</p>
-          </div>
-        </article>
-
-        <article class="person">
-          <img
-            src="https://commons.wikimedia.org/wiki/Special:FilePath/Pierre_de_Fermat.jpg"
-            alt="Portrait de Pierre de Fermat"
-            loading="lazy">
-          <div>
-            <h3>Pierre de Fermat</h3>
-            <p>1601–1665 · XVIIe siècle</p>
-          </div>
-        </article>
-
-        <article class="person">
-          <img
-            src="https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Friedrich_Gauss.jpg"
-            alt="Portrait de Carl Friedrich Gauss"
-            loading="lazy">
-          <div>
-            <h3>Carl Friedrich Gauss</h3>
-            <p>1777–1855 · XVIIIe–XIXe siècles</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
     <section class="card">
       <h2>À venir</h2>
 
@@ -348,10 +354,11 @@
       <span class="pill">Facultatif · à rendre au plus tard le 4 janvier 2027</span>
       <h2>Devoir maison</h2>
       <p>
-        <a class="doclink"
-           href="documents-terminale/Devoir_Maison_Complexes.pdf"
-           target="_blank"
-           rel="noopener">
+        <a
+          class="doclink"
+          href="documents-terminale/Devoir_Maison_Complexes.pdf"
+          target="_blank"
+          rel="noopener">
           📄 DM3 — Trigonométrie de Première et complexes (point de vue géométrique)
         </a>
       </p>
