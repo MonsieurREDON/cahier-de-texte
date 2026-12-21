@@ -3,13 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#102b46">
-  <title>Terminale — Mathématiques</title>
+  <meta name="theme-color" content="#2fc878">
+  <title>Terminale — Option Maths Expertes</title>
   <style>
     :root {
       --ink: #172b3d;
       --navy: #102b46;
-      --blue: #245b82;
       --mint: #dff4ed;
       --gold: #f2c46d;
       --paper: #f5f8fa;
@@ -53,7 +52,7 @@
     header {
       position: relative;
       overflow: hidden;
-      background: linear-gradient(120deg, #102b46, #174d69);
+      background: #2fc878;
       color: white;
     }
 
@@ -61,15 +60,13 @@
       max-width: 1000px;
       margin: auto;
       padding: 54px 24px 58px;
-      position: relative;
-      z-index: 1;
     }
 
     .eyebrow {
       text-transform: uppercase;
       letter-spacing: 0.17em;
       font-size: 0.75rem;
-      color: #b9dfdc;
+      color: #eafff2;
       font-weight: 700;
       margin: 0 0 8px;
     }
@@ -82,25 +79,9 @@
     }
 
     .hero p:last-child {
-      color: #d8e8ed;
+      color: #f0fff6;
       margin: 15px 0 0;
       font-size: 1.08rem;
-    }
-
-    .math-art {
-      position: absolute;
-      right: max(4vw, calc((100vw - 1000px) / 2));
-      top: 50%;
-      transform: translateY(-50%);
-      width: 220px;
-      height: 190px;
-      opacity: 0.72;
-      color: #f5d28d;
-    }
-
-    .math-art svg {
-      width: 100%;
-      height: 100%;
     }
 
     .wrap {
@@ -214,6 +195,41 @@
       color: #7050a0;
     }
 
+    .portraits {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .person {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: #f7fafb;
+    }
+
+    .person img {
+      display: block;
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      object-position: top;
+    }
+
+    .person div {
+      padding: 13px 15px;
+    }
+
+    .person h3 {
+      margin: 0 0 3px;
+    }
+
+    .person p {
+      margin: 0;
+      color: #586d7b;
+      font-size: 0.92rem;
+    }
+
     footer {
       text-align: center;
       color: #647987;
@@ -226,11 +242,6 @@
         padding: 42px 22px;
       }
 
-      .math-art {
-        right: -55px;
-        opacity: 0.25;
-      }
-
       .wrap {
         padding: 0 14px;
       }
@@ -240,8 +251,13 @@
       }
 
       .tasks,
-      .sessions {
+      .sessions,
+      .portraits {
         grid-template-columns: 1fr;
+      }
+
+      .person img {
+        height: 220px;
       }
 
       .sessions {
@@ -257,24 +273,52 @@
 
   <header>
     <div class="hero">
-      <p class="eyebrow">Cours & ressources</p>
+      <p class="eyebrow">Cours &amp; ressources</p>
       <h1>Terminale</h1>
-      <p>Mathématiques · Informations et travail de la classe</p>
-    </div>
-
-    <div class="math-art" aria-hidden="true">
-      <svg viewBox="0 0 220 190" fill="none">
-        <path d="M10 150H210M38 175V15" stroke="currentColor" stroke-width="1.5"/>
-        <path d="M38 150C60 147 64 48 110 50s48 90 100 8" stroke="currentColor" stroke-width="3"/>
-        <circle cx="110" cy="50" r="5" fill="currentColor"/>
-        <text x="150" y="35" fill="currentColor" font-size="24">π</text>
-        <text x="48" y="30" fill="currentColor" font-size="19">f(x)</text>
-        <path d="M22 124l16 0M22 98l16 0M22 72l16 0M64 150v-8M90 150v-8M116 150v-8M142 150v-8" stroke="currentColor"/>
-      </svg>
+      <p>Option Maths Expertes</p>
     </div>
   </header>
 
   <main class="wrap">
+    <section class="card">
+      <h2>Quelques grands mathématiciens</h2>
+
+      <div class="portraits">
+        <article class="person">
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Diophantus.jpg"
+            alt="Portrait de Diophante d’Alexandrie"
+            loading="lazy">
+          <div>
+            <h3>Diophante d’Alexandrie</h3>
+            <p>IIIe siècle</p>
+          </div>
+        </article>
+
+        <article class="person">
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Pierre_de_Fermat.jpg"
+            alt="Portrait de Pierre de Fermat"
+            loading="lazy">
+          <div>
+            <h3>Pierre de Fermat</h3>
+            <p>1601–1665 · XVIIe siècle</p>
+          </div>
+        </article>
+
+        <article class="person">
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Friedrich_Gauss.jpg"
+            alt="Portrait de Carl Friedrich Gauss"
+            loading="lazy">
+          <div>
+            <h3>Carl Friedrich Gauss</h3>
+            <p>1777–1855 · XVIIIe–XIXe siècles</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <section class="card">
       <h2>À venir</h2>
 
@@ -322,7 +366,10 @@
 
     <section class="card message">
       <h2>À retenir</h2>
-      <p>Le prochain gros devoir surveillé aura lieu courant janvier, autour du 20 janvier 2027.</p>
+      <p>
+        Le prochain gros devoir surveillé aura lieu courant janvier,
+        autour du 20 janvier 2027.
+      </p>
     </section>
 
     <section class="card">
