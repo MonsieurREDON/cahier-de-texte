@@ -1,125 +1,590 @@
 <!DOCTYPE html>
 <html lang="fr">
-<p>
-        <a href="index.html">← RETOUR À LA PAGE D'ACCUEIL</a>
-</p>
-  <hr>
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#245b82">
+  <title>Seconde — Mathématiques</title>
 
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-5ZCFXRWZ');</script>
-<!-- End Google Tag Manager -->
-    
-    <meta charset="UTF-8">
-    <title>Seconde</title>
+  <!-- Google Tag Manager -->
+  <script>
+    (function(w,d,s,l,i) {
+      w[l]=w[l]||[];
+      w[l].push({'gtm.start': new Date().getTime(), event:'gtm.js'});
+      var f=d.getElementsByTagName(s)[0],
+          j=d.createElement(s),
+          dl=l!='dataLayer'?'&l='+l:'';
+      j.async=true;
+      j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+      f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-5ZCFXRWZ');
+  </script>
+  <!-- End Google Tag Manager -->
+
+  <style>
+    :root {
+      --ink: #263440;
+      --navy: #18364f;
+      --blue: #245b82;
+      --paper: #f4f8fa;
+      --line: #dce6ec;
+      --tuesday: #28704f;
+      --thursday: #7050a0;
+      --friday: #a45b20;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    a {
+      color: #17618a;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: #b36526;
+    }
+
+    .top {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px 24px;
+    }
+
+    .back {
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+    }
+
+    header {
+      background: linear-gradient(120deg, #245b82, #347ba0);
+      color: white;
+    }
+
+    .header-inner {
+      max-width: 1100px;
+      margin: auto;
+      padding: 30px 24px;
+      display: flex;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .hero {
+      flex: 0 0 34%;
+      padding: 10px 0;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.17em;
+      font-size: 0.75rem;
+      color: #d8edf8;
+      font-weight: 700;
+      margin: 0 0 8px;
+    }
+
+    h1 {
+      font-size: clamp(2.5rem, 5vw, 4.2rem);
+      line-height: 1.04;
+      margin: 0;
+      letter-spacing: -0.05em;
+    }
+
+    .hero p:last-child {
+      color: #e8f4fa;
+      margin: 12px 0 0;
+      font-size: 1.08rem;
+    }
+
+    .header-portraits {
+      display: flex;
+      flex: 1;
+      justify-content: space-around;
+      align-items: flex-start;
+      gap: 22px;
+    }
+
+    .header-person {
+      flex: 1;
+      max-width: 135px;
+      text-align: center;
+      color: white;
+      font-size: 0.8rem;
+      line-height: 1.25;
+      font-weight: 650;
+    }
+
+    .header-person img {
+      display: block;
+      width: 112px;
+      height: 112px;
+      margin: 0 auto 8px;
+      border: 2px solid #ffffffb8;
+      border-radius: 16px;
+      object-fit: cover;
+      object-position: top;
+    }
+
+    .header-person span {
+      display: block;
+      margin-top: 4px;
+      color: #d8edf8;
+      font-weight: 500;
+    }
+
+    .wrap {
+      max-width: 1100px;
+      margin: -20px auto 60px;
+      padding: 0 24px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 26px 30px;
+      margin: 18px 0;
+      box-shadow: 0 8px 26px #18354a0a;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      margin: 0 0 16px;
+      color: var(--navy);
+    }
+
+    .exam {
+      border-left: 5px solid #e6a14e;
+      background: #fffaf2;
+    }
+
+    .exam p {
+      margin: 8px 0;
+    }
+
+    .doclink {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #eaf4f8;
+      border-radius: 9px;
+      padding: 10px 14px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .day-columns {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .day-column {
+      min-width: 0;
+      padding: 16px;
+      border-radius: 12px;
+      background: #f8fafb;
+      border-top: 5px solid;
+    }
+
+    .day-column h3 {
+      margin: 0 0 10px;
+      font-size: 1.1rem;
+    }
+
+    .day-column.tuesday {
+      border-color: var(--tuesday);
+    }
+
+    .day-column.tuesday h3,
+    .day-column.tuesday .date {
+      color: var(--tuesday);
+    }
+
+    .day-column.thursday {
+      border-color: var(--thursday);
+    }
+
+    .day-column.thursday h3,
+    .day-column.thursday .date {
+      color: var(--thursday);
+    }
+
+    .day-column.friday {
+      border-color: var(--friday);
+    }
+
+    .day-column.friday h3,
+    .day-column.friday .date {
+      color: var(--friday);
+    }
+
+    .session {
+      padding: 11px 0;
+      border-bottom: 1px solid #e8edf0;
+      margin: 0;
+      font-size: 0.94rem;
+    }
+
+    .session:last-child {
+      border-bottom: 0;
+    }
+
+    .date {
+      display: block;
+      font-weight: 750;
+      margin-bottom: 3px;
+    }
+
+    .exception {
+      border-left: 5px solid #8a9299;
+      background: #f8f9fa;
+    }
+
+    footer {
+      text-align: center;
+      color: #647987;
+      font-size: 0.9rem;
+      margin: 24px 0 0;
+    }
+
+    @media (max-width: 800px) {
+      .header-inner {
+        gap: 18px;
+      }
+
+      .hero {
+        flex-basis: 30%;
+      }
+
+      .header-portraits {
+        gap: 10px;
+      }
+
+      .header-person img {
+        width: 90px;
+        height: 90px;
+      }
+
+      .day-columns {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .header-inner {
+        padding: 24px 18px;
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .hero {
+        flex-basis: auto;
+      }
+
+      .header-portraits {
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+      }
+
+      .header-person {
+        width: 31%;
+        max-width: none;
+        flex: 1;
+        font-size: 0.73rem;
+      }
+
+      .header-person img {
+        width: min(22vw, 88px);
+        height: min(22vw, 88px);
+      }
+
+      .top {
+        padding: 16px 18px;
+      }
+
+      .wrap {
+        padding: 0 14px;
+      }
+
+      .card {
+        padding: 21px 19px;
+      }
+    }
+  </style>
 </head>
+
 <body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript>
+    <iframe
+      src="https://www.googletagmanager.com/ns.html?id=GTM-5ZCFXRWZ"
+      height="0"
+      width="0"
+      style="display:none;visibility:hidden">
+    </iframe>
+  </noscript>
+  <!-- End Google Tag Manager (noscript) -->
 
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5ZCFXRWZ"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
+  <nav class="top">
+    <a class="back" href="index.html">← Retour à la page d’accueil</a>
+  </nav>
 
-    <h1 style="text-align:center;>"Classe de Seconde</h1>
+  <header>
+    <div class="header-inner">
+      <div class="hero">
+        <p class="eyebrow">Cours &amp; ressources</p>
+        <h1>Seconde</h1>
+        <p>Mathématiques</p>
+      </div>
 
-    <h3><span style="color: red;">Prochain devoir :</span> mardi 5/1/2027</h3>
-    <p> chapitre 4 Fonction (4 fiches + activités + tracé de courbes ); 1h, calculatrice non autorisée </p>
+      <div class="header-portraits">
+        <div class="header-person">
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Andrew_Wiles.jpg"
+            alt="Portrait d’Andrew Wiles">
+          <b>Andrew Wiles</b>
+          <span>né en 1953</span>
+        </div>
 
-<hr>
-    <p>
-        <a href="documents-seconde.html">DOCUMENTS→</a>
-    </p>
-<hr>
+        <div class="header-person">
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Albert_Einstein_Head.jpg"
+            alt="Portrait d’Albert Einstein">
+          <b>Albert Einstein</b>
+          <span>1879–1955</span>
+        </div>
 
-<h3>Message à l'attention des élèves:</h3>
+        <div class="header-person">
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Erd%C5%91s.jpg"
+            alt="Portrait de Paul Erdős">
+          <b>Paul Erdős</b>
+          <span>1913–1996</span>
+        </div>
+      </div>
+    </div>
+  </header>
 
+  <main class="wrap">
+    <section class="card exam">
+      <h2>Prochain devoir</h2>
+      <p><strong>Mardi 5 janvier 2027</strong></p>
+      <p>
+        Chapitre 4 : fonctions (quatre fiches, activités et tracé de courbes).
+        Durée : 1 h. Calculatrice non autorisée.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Documents</h2>
+      <a class="doclink" href="documents-seconde.html">
+        Consulter les documents de Seconde →
+      </a>
+    </section>
+
+    <section class="card">
+      <h2>Message à l’attention des élèves</h2>
+      <p>Aucun message pour le moment.</p>
+    </section>
+
+    <section class="card">
+      <h2>Séances passées</h2>
+
+      <div class="day-columns">
+        <section class="day-column tuesday">
+          <h3>Mardi</h3>
+
+          <p class="session">
+            <span class="date">8/12</span>
+            Valeur absolue
+          </p>
+          <p class="session">
+            <span class="date">1/12</span>
+            Cf / récipient / déplacement / fonctions
+          </p>
+          <p class="session">
+            <span class="date">24/11</span>
+            Cf / fonctions : TV
+          </p>
+          <p class="session">
+            <span class="date">17/11</span>
+            Absent
+          </p>
+          <p class="session">
+            <span class="date">10/11</span>
+            DS de calcul littéral ; exercice 1 de la fiche fonctions ; résolution d’équation produit
+          </p>
+          <p class="session">
+            <span class="date">3/11</span>
+            Intervalles de ℝ ; fiche, exercices et exercice du livre en AP
+          </p>
+          <p class="session">
+            <span class="date">13/10</span>
+            Chapitre 3 : calcul littéral ; distributivité (fiche et exercice du livre en AP)
+          </p>
+          <p class="session">
+            <span class="date">6/10</span>
+            Interrogation d’automatismes ; correction des fiches vecteurs ; révision pour le DS
+          </p>
+          <p class="session">
+            <span class="date">29/9</span>
+            Correction de l’activité sur la somme de deux vecteurs, calcul mental ; exercices sur les translations et constructions de points
+          </p>
+          <p class="session">
+            <span class="date">22/9</span>
+            Chapitre 2 : vecteurs, égalité de deux vecteurs, translation, parallélogramme. En AP : exercices 1 p. 282 et 3 à 8 p. 208–299
+          </p>
+          <p class="session">
+            <span class="date">15/9</span>
+            Interrogation ; distribution de la correction et du document calculatrice ; exercices et correction des exercices 8, 10 et 11
+          </p>
+          <p class="session">
+            <span class="date">8/9</span>
+            Correction des exercices 2, 3 et 4 ; nombres pairs et impairs ; carré d’un pair ou d’un impair. En AP : division euclidienne et démonstration sur le reste de n² par 4
+          </p>
+          <p class="session">
+            <span class="date">1/9</span>
+            Deux heures en AP ; présentation de l’année, DS et interrogations ; chapitre 1 : arithmétique ; jeu de rôle de présentation orale
+          </p>
+        </section>
+
+        <section class="day-column thursday">
+          <h3>Jeudi</h3>
+
+          <p class="session">
+            <span class="date">10/12</span>
+            Interrogation TV/TS ; distance entre deux nombres
+          </p>
+          <p class="session">
+            <span class="date">3/12</span>
+            Cf / interrogation : image, antécédent, équation, inéquation
+          </p>
+          <p class="session">
+            <span class="date">26/11</span>
+            Cf / fonction : TS
+          </p>
+          <p class="session">
+            <span class="date">19/11</span>
+            Travail en groupe sur les exercices 4 et 5 de la fiche 1 (fonctions)
+          </p>
+          <p class="session">
+            <span class="date">12/11</span>
+            Travail en groupe sur les exercices 1, 2 et 3
+          </p>
+          <p class="session">
+            <span class="date">5/11</span>
+            Correction des exercices sur les intervalles ; fin de la fiche
+          </p>
+          <p class="session">
+            <span class="date">15/10</span>
+            Identités remarquables ; exercices de la fiche
+          </p>
+          <p class="session">
+            <span class="date">8/10</span>
+            Révisions sur les vecteurs pour le DS du 10 octobre
+          </p>
+          <p class="session">
+            <span class="date">1/10</span>
+            Interrogation sur les vecteurs ; calcul mental ; fiche sur la colinéarité et copies du DS1 d’arithmétique
+          </p>
+          <p class="session">
+            <span class="date">24/9</span>
+            Devoir sur le chapitre 1
+          </p>
+          <p class="session">
+            <span class="date">17/9</span>
+            Correction de l’exercice 14 ; nombres premiers entre eux ; fraction irréductible
+          </p>
+          <p class="session">
+            <span class="date">10/9</span>
+            Correction des exercices 5, 6 et 7
+          </p>
+          <p class="session">
+            <span class="date">3/9</span>
+            Début du cours : ℕ, ℤ et division euclidienne
+          </p>
+        </section>
+
+        <section class="day-column friday">
+          <h3>Vendredi</h3>
+
+          <p class="session">
+            <span class="date">11/12</span>
+            Exercices de calculs et d’équations sur les valeurs absolues
+          </p>
+          <p class="session">
+            <span class="date">4/12</span>
+            Signe d’une fonction ; produit
+          </p>
+          <p class="session">
+            <span class="date">20/11</span>
+            Bilan de la fiche 1 (image, antécédent, M(x, f(x)) et ensemble de définition) ; fiche 2, exercices 1 et 2
+          </p>
+          <p class="session">
+            <span class="date">13/11</span>
+            Correction des exercices
+          </p>
+          <p class="session">
+            <span class="date">6/11</span>
+            Ensemble de définition, image, intervalle
+          </p>
+          <p class="session">
+            <span class="date">16/10</span>
+            Correction des exercices sur les identités remarquables ; fin du chapitre 3 sur le calcul littéral
+          </p>
+          <p class="session">
+            <span class="date">9/10</span>
+            Correction de l’interrogation ; révisions
+          </p>
+          <p class="session">
+            <span class="date">2/10</span>
+            Automatismes ; fiche d’exercices sur les vecteurs
+          </p>
+          <p class="session">
+            <span class="date">25/9</span>
+            Somme de deux vecteurs
+          </p>
+          <p class="session">
+            <span class="date">18/9</span>
+            Correction des exercices ; fin du chapitre
+          </p>
+          <p class="session">
+            <span class="date">11/9</span>
+            Calcul mental ; démonstration de Pythagore ; correction de l’exercice 8
+          </p>
+          <p class="session">
+            <span class="date">4/9</span>
+            Correction des exercices 1 et 2 ; automatismes ; présentation du site et des devoirs maison
+          </p>
+        </section>
+      </div>
+    </section>
+
+    <section class="card exception">
+      <h2>Séance exceptionnelle</h2>
+      <p class="session">
+        <span class="date">Lundi 14/9</span>
+        Deux heures de soutien en groupe : division, vérification d’une égalité et recherche de k (pair ou impair).
+      </p>
+    </section>
+
+    <footer>Mathématiques · Classe de Seconde</footer>
+  </main>
 </body>
-
-<hr>
-
-
-<h3>Séances passées:</h3>
-
-<p><span style="color: #28704F; text-decoration: underline;">vendredi 11/12</span>: exercices (calculs, équations) sur les VA </p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">jeudi 10/12</span>: interro TV/TS; Distance entre deux nombres </p>
-
-<p><span style="color: #28704F; text-decoration: underline;">mardi 8/12</span>: Valeur absolue </p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">vendredi 4/12</span>: signe d'une fonction, produit </p>
-
-<p><span style="color: #28704F; text-decoration: underline;">jeudi 3/12</span>: Cf / interrogation image, antécédent, éqtion, inéquation. </p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">mardi 1/12</span>: Cf / récipient / déplacement / fonctions: </p>
-
-<p><span style="color: #28704F; text-decoration: underline;">jeudi 26/11</span>: Cf / fonction: TS. </p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">mardi 24/11</span>: Cf / fonctions: TV.</p>
-
-<p><span style="color: #28704F; text-decoration: underline;">vendredi 20/11</span>: bilan fiche 1 (image, antécédent, M(x,f(x)) et ensemble de défition: fiche 2 ex 1 et 2. </p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">jeudi 19/11</span>: Travail en groupe sur les ex 4 et 5 fiche 1 (fonctions) </p>
-
-<p> mardi 17 Novembre: absent </p>
-
-<p><span style="color: #28704F; text-decoration: underline;">vendredi 13/11</span>: correction des exercices </p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">jeudi 12/11</span>: Travail en groupe sur les ex 1, 2 et 3 </p>
-
-<p><span style="color: #28704F; text-decoration: underline;">mardi 10/11</span>: DS Calcul littéral, ex1 fiche (fonction), résoltion équation produit </p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">vendredi 6/11</span>: Ensemble de définition, image, intervalle </p>
-
-<p><span style="color: #28704F; text-decoration: underline;">jeudi 5/11</span>: Correction des exercices sur les intervalles; fin de la fiche</p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">mardi 3/11</span>: Intervalles de IR; fiche, exercices, ex du livre en AP.</p>
-
-<p><span style="color: #28704F; text-decoration: underline;">vendredi 16/10</span>: Correction des exercices sur les identités remarquables; fin du "chapitre 3 sur le calcul littéral"</p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">jeudi 15/10</span>: Identités remarquables; exercices de la fiche</p>
-
-<p><span style="color: #28704F; text-decoration: underline;">mardi 13/10</span>: Chapitre 3: Calcul littéral; distributivité (fiche + ex du livre en AP)</p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">vendredi 9/10</span>: Correction interrogation + révisions</p>
-
-<p><span style="color: #28704F; text-decoration: underline;">jeudi 8/10</span>: Révisions sur les vecteurs pour le DS du 10 Octobre</p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">mardi 6/10</span>: Interrogation automatisme; correction fiches vecteur; révision pour le DS de samedi</p>
-
-<p><span style="color: #28704F; text-decoration: underline;">vendredi 2/10</span>: Automatisme; fiche d'ex vecteur</p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">jeudi 1/10</span>: Interrogation sur les vecteurs; calcul mental, distribution de la fiche sur la colinéarité et des copies du DS1 d'arithmétique.</p>
-
-<p><span style="color: #28704F; text-decoration: underline;">mardi 29/9</span>: Correction activité sur la somme de 2 vecteurs, calcul mental; exercices fiche translation, construction de points</p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">vendredi 25/9</span>: Somme de 2 vecteurs</p>
-
-<p><span style="color: #28704F; text-decoration: underline;">jeudi 24/9</span>: Devoir sur le chapitre 1</p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">mardi 22/9</span>: Chapitre 2: Vecteurs, égalité de 2 vecteurs translation, parallélogramme. En AP, ex 1 p 282, 3, 4, 5, 6, 7 et 8 p208-299</p>
-
-<p><span style="color: #28704F; text-decoration: underline;">vendredi 18/9</span>: Correction exercices fin du chapitre</p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">jeudi 17/9</span>: Correction exercice 14; nombres premiers entre-eux; fraction irréductible</p>
-
-<p><span style="color: #28704F; text-decoration: underline;">mardi 15/9</span>: Interrogation; distribution correction + doc calculatrice; 2ème heure: exercices + correction ex 8, 10 et 11</p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">lundi 14/9</span>: Séance exceptionnelle 2*1h en soutien en groupe; division, tester une égalité, trouver k (pair, impair)</p>
-
-<p><span style="color: #28704F; text-decoration: underline;">vendredi 11/9</span>: Calcul mental; démonstration de Pytagore; correction de l'exercice 8</p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">jeudi 10/9</span>: Correction exercices 5, 6 et 7</p>
-
-<p><span style="color: #28704F; text-decoration: underline;">mardi 8/9</span>: Correction des exercices 2, 3 et 4; cours: nombres pairs, impairs, ppté sur le carré d'un pair ou d'un impair. En AP, division euclidienne, reprise de la démonstration du matin, division euclidienne de n^2 par 4 (on démontre que le reste ne peut pas être égal à 4).</p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">vendredi 4/9</span>: Correction ex1 et début de correction, ex2; automatisme en début de séance. Explication du site et notamment des DM.</p>
-
-<p><span style="color: #28704F; text-decoration: underline;">jeudi 3/9</span>: Début cours: IN, Z, division euclidienne</p>
-
-<p><span style="color: #7050A0; text-decoration: underline;">mardi 1/9</span>: 2*1h en AP. Présentation du déroulé de l'année, DS, interrogation, etc... Distribution du chapitre 1 (Arithmétique cours+exercices). Jeu de rôle pour présenter son(sa) voisin(e) au tableau à l'oral.</p>
-
 </html>
