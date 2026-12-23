@@ -1,181 +1,354 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <title>Documents Seconde</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#245b82">
+  <title>Documents — Seconde</title>
+
+  <style>
+    :root {
+      --ink: #263440;
+      --navy: #18364f;
+      --blue: #347ba0;
+      --paper: #f4f8fa;
+      --line: #dce6ec;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    a {
+      color: #17618a;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: #b36526;
+    }
+
+    .top {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px 24px;
+    }
+
+    .back {
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+    }
+
+    header {
+      color: white;
+      background: linear-gradient(120deg, #245b82, #347ba0);
+    }
+
+    .hero {
+      max-width: 1000px;
+      margin: auto;
+      padding: 38px 24px 44px;
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: #d8edf8;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.17em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.4rem, 6vw, 4rem);
+      line-height: 1.08;
+      letter-spacing: -0.04em;
+    }
+
+    .hero p:last-child {
+      margin: 12px 0 0;
+      color: #e8f4fa;
+      font-size: 1.08rem;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: -18px auto 60px;
+      padding: 0 24px;
+      position: relative;
+    }
+
+    .card {
+      margin: 18px 0;
+      padding: 26px 30px;
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: 0 8px 26px #18354a0a;
+    }
+
+    h2 {
+      margin: 0 0 16px;
+      color: var(--navy);
+      font-size: 1.35rem;
+    }
+
+    h3 {
+      margin: 24px 0 12px;
+      padding-bottom: 8px;
+      color: var(--navy);
+      font-size: 1.05rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    h3:first-of-type {
+      margin-top: 0;
+    }
+
+    .resource-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .resource-link {
+      display: block;
+      padding: 12px 15px;
+      background: #f2f8fb;
+      border: 1px solid #dfeaf0;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: background-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .resource-link:hover {
+      background: #e8f3f8;
+      transform: translateX(2px);
+    }
+
+    .chapter {
+      margin-top: 24px;
+    }
+
+    .chapter h3 {
+      margin-top: 0;
+    }
+
+    .videos .resource-link {
+      background: #f8fafb;
+      border-color: #e4eaee;
+    }
+
+    footer {
+      margin: 24px 0 0;
+      color: #647987;
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      .top {
+        padding: 16px 18px;
+      }
+
+      .hero {
+        padding: 30px 20px 36px;
+      }
+
+      main {
+        padding: 0 14px;
+      }
+
+      .card {
+        padding: 21px 19px;
+      }
+
+      .resource-link {
+        padding: 11px 12px;
+      }
+    }
+  </style>
 </head>
 
 <body>
+  <nav class="top">
+    <a class="back" href="seconde.html">← Retour à la page Seconde</a>
+  </nav>
 
-    <p>
-        <a href="seconde.html">← RETOUR À LA PAGE "Seconde"</a>
-    </p>
+  <header>
+    <div class="hero">
+      <p class="eyebrow">Cours &amp; ressources</p>
+      <h1>Documents de Seconde</h1>
+      <p>Mathématiques</p>
+    </div>
+  </header>
 
-    <h2 style="color: blue; font-weight: normal; display: inline-block; padding: 6px 12px; border: 1px solid #ccc; background-color: #f4f6f8; border-radius: 6px;">
-        PDF
-    </h2>
+  <main>
+    <section class="card">
+      <h2>Cours et exercices</h2>
 
-    <br>
-
-    <a href="documents-seconde/Programme Seconde.pdf" target="_blank">
-        📄 Programme officiel
-    </a>
-
-    <br>
-
-    <a href="documents-seconde/Chap_1_Arithmetique_2nde.pdf" target="_blank">
-        📄 Chap 1 : Arithmétique (cours)
-    </a>
-   <br>
-<a href="documents-seconde/fiche_d_exercices_chap1_seconde_Arithmetique.pdf" target="_blank">
-        📄 Chap 1 : Arithmétique (exercices)
-    </a>
-     <br>
-<a href="documents-seconde/vecteurs_egaux.pdf" target="_blank">
-        📄 Vecteurs égaux (Chap 2: activité, cours, exercices)
-    </a>
-      <br>
-<a href="documents-seconde/documents-seconde/fiche_somme_de_2_vecteurs.pdf" target="_blank">
-        📄 Somme de 2 vecteurs (Chap 2: activité, cours, exercices)
-    </a>
-<br>
-<a href="documents-seconde/k_vec_u.pdf" target="_blank">
-        📄 Multiplication d'un réel par un vecteur (Chap 2: activité, cours, exercices)
-    </a>
- 
-<br>
-<a href="documents-seconde/Chap2exo.pdf" target="_blank">
-        📄 fiche d'exercices translation, construction de points vérfiant une égalité (chap 2)
-    </a>
-<br>
-<a href="documents-seconde/exo.pdf" target="_blank">
-        📄 fiche d'exercices construction de points vérfiant une égalité (avec colinéarité; chap 2)
-    </a>
-<br>
-<a href="documents-seconde/documents-seconde/revisions.pdf" target="_blank">
-        📄 fiche d'exercices vecteurs (révisions)
-    </a>
-<br>
-<a href="documents-seconde/fiche_rappel_dvp_expressions_litterales.pdf" target="_blank">
-        📄 fiche d'exercices (développement)
-    </a>
-    <br>
-<a href="documents-seconde/2nde_id_rq-3.pdf" target="_blank">
-        📄 fiche de cours: identités remarquables
-    </a>
-  <br>
-<a href="documents-seconde/Fiche_intervalles.pdf" target="_blank">
-        📄 fiche de cours: intervalle de IR
-    </a>
-  <br>
-<a href="documents-seconde/fiche_fonction.pdf" target="_blank">
-        📄 fiche de cours: fonction (Généralités)
-    </a>
-
-     <br>
-<a href="documents-seconde/fiche2_resolution_graphique.pdf" target="_blank">
-        📄 fiche de cours: fonction (Résolutions Graphiques)
-    </a>
-<br>
-<a href="documents-seconde/fiche3_variations_extremums.pdf" target="_blank">
-        📄 fiche de cours: fonction (Variations)
-    </a>
-
-    <br>
-<a href="documents-seconde/fiche4_signe_fonction.pdf" target="_blank">
-        📄 fiche de cours: fonction (Signe)
-    </a>
-    <br>
-<a href="documents-seconde/trajet_de_lea.pdf" target="_blank">
-        📄 fonctions / Léa
-    </a>
-    <br>
-<a href="documents-seconde/recipients_et_courbes.pdf" target="_blank">
-        📄 fonctions / récipients
-    </a>
-    <br>
-<a href="documents-seconde/exercices_tableaux_de_variation_v3.pdf" target="_blank">
-        📄 fonctions / TV
-    </a>
-<br>
-<a href="documents-seconde/exercices_tableaux_de_variation_signes.pdf" target="_blank">
-        📄 fonctions / TS
-    </a>
-    
-    <h3>Anciens devoirs</h3>
-
-    <a href="documents-seconde/DS_fonction_affine_2nde_5- samedi 21 Mars 2026.pdf" target="_blank">
-        📄 DS sur les fonctions affines
-    </a>
-     <br>
-
-    <a href="documents-seconde/DS_proba_modifie_Avril_2026.pdf" target="_blank">
-        📄 DS sur les probabilités et un exercice sur les équations quotients
-    </a>
-    <br>
-
-    <a href="documents-seconde/DS_2nde_ancien.pdf" target="_blank">
-        📄 DS sur les vecteurs
-    </a>
-
-    <h3>Devoirs de l'année en cours (2026/27)</h3>
-
-  <a href="documents-seconde/interroarithm.pdf" target="_blank">
-        📄 interrogation arithmétique
-    </a>
-
-    <br>
-    <a href="documents-seconde/correctioninterro1.pdf" target="_blank">
-        📄 Correction interrogation arithmétique
-    </a>
-
-    <br>
-    <a href="documents-seconde/DS_2nde_arithmtique.pdf" target="_blank">
-        📄 DS1 (arithmétique)
-    </a>
-
-    <br>
-    <a href="documents-seconde/correc.pdf" target="_blank">
-        📄 correction DS1 (arithmétique)
-    </a>
-    
-    <br>
-    <a href="documents-seconde/interrogation_calcul_mental_seconde.pdf" target="_blank">
-        📄 interro calcul mental
-    </a>
-    <br>
-    <a href="documents-seconde/documents-seconde/ds_vecteurs_enonce.pdf" target="_blank">
-        📄 DS sur les vecteurs
-    </a>
-
-    <br>
-    <a href="documents-seconde/ds_calcul_litteral.pdf" target="_blank">
-        📄 DS sur les identités remarquables, développements.
-    </a>
-    <br>
-     <a href="documents-seconde/ds_calcul_litteral_corrige.pdf" target="_blank">
-        📄 Correction (DS sur les identités remarquables, développements).
-    </a>
-    <br>
-    <a href="documents-seconde/lecture_graphique_interro.pdf" target="_blank">
-        📄 interrogation / lecture graphique - fonctions.
-    </a>
-    <br>
-
-    <h2 style="color: blue; font-weight: normal; display: inline-block; padding: 6px 12px; border: 1px solid #ccc; background-color: #f4f6f8; border-radius: 6px;">
-        Vidéos
-    </h2>
-
-    <p>
-        <a href="https://www.youtube.com/watch?v=l0qFnJ46ZF0" target="_blank">
-            ▶️ Les quadrilatères (définitions, propriétés, etc...)
+      <div class="resource-list">
+        <a class="resource-link" href="documents-seconde/Programme Seconde.pdf" target="_blank" rel="noopener">
+          📄 Programme officiel
         </a>
-    </p>
-    
-<p>
-        <a href="https://www.youtube.com/watch?v=FMpcZWFyiJQ" target="_blank">
-            ▶️ Produit d'un vecteur par un réel (définitions, propriétés, etc...)
+
+        <div class="chapter">
+          <h3>Chapitre 1 · Arithmétique</h3>
+          <div class="resource-list">
+            <a class="resource-link" href="documents-seconde/Chap_1_Arithmetique_2nde.pdf" target="_blank" rel="noopener">
+              📄 Cours
+            </a>
+            <a class="resource-link" href="documents-seconde/fiche_d_exercices_chap1_seconde_Arithmetique.pdf" target="_blank" rel="noopener">
+              📄 Exercices
+            </a>
+          </div>
+        </div>
+
+        <div class="chapter">
+          <h3>Chapitre 2 · Vecteurs</h3>
+          <div class="resource-list">
+            <a class="resource-link" href="documents-seconde/vecteurs_egaux.pdf" target="_blank" rel="noopener">
+              📄 Vecteurs égaux : activité, cours et exercices
+            </a>
+            <a class="resource-link" href="documents-seconde/documents-seconde/fiche_somme_de_2_vecteurs.pdf" target="_blank" rel="noopener">
+              📄 Somme de deux vecteurs : activité, cours et exercices
+            </a>
+            <a class="resource-link" href="documents-seconde/k_vec_u.pdf" target="_blank" rel="noopener">
+              📄 Multiplication d’un réel par un vecteur : activité, cours et exercices
+            </a>
+            <a class="resource-link" href="documents-seconde/Chap2exo.pdf" target="_blank" rel="noopener">
+              📄 Exercices sur les translations et la construction de points vérifiant une égalité
+            </a>
+            <a class="resource-link" href="documents-seconde/exo.pdf" target="_blank" rel="noopener">
+              📄 Exercices de construction de points vérifiant une égalité avec colinéarité
+            </a>
+            <a class="resource-link" href="documents-seconde/documents-seconde/revisions.pdf" target="_blank" rel="noopener">
+              📄 Exercices de révision sur les vecteurs
+            </a>
+          </div>
+        </div>
+
+        <div class="chapter">
+          <h3>Calcul littéral et intervalles</h3>
+          <div class="resource-list">
+            <a class="resource-link" href="documents-seconde/fiche_rappel_dvp_expressions_litterales.pdf" target="_blank" rel="noopener">
+              📄 Exercices de développement
+            </a>
+            <a class="resource-link" href="documents-seconde/2nde_id_rq-3.pdf" target="_blank" rel="noopener">
+              📄 Cours : identités remarquables
+            </a>
+            <a class="resource-link" href="documents-seconde/Fiche_intervalles.pdf" target="_blank" rel="noopener">
+              📄 Cours : intervalles de ℝ
+            </a>
+          </div>
+        </div>
+
+        <div class="chapter">
+          <h3>Fonctions</h3>
+          <div class="resource-list">
+            <a class="resource-link" href="documents-seconde/fiche_fonction.pdf" target="_blank" rel="noopener">
+              📄 Cours : généralités sur les fonctions
+            </a>
+            <a class="resource-link" href="documents-seconde/fiche2_resolution_graphique.pdf" target="_blank" rel="noopener">
+              📄 Cours : résolutions graphiques
+            </a>
+            <a class="resource-link" href="documents-seconde/fiche3_variations_extremums.pdf" target="_blank" rel="noopener">
+              📄 Cours : variations
+            </a>
+            <a class="resource-link" href="documents-seconde/fiche4_signe_fonction.pdf" target="_blank" rel="noopener">
+              📄 Cours : signe d’une fonction
+            </a>
+            <a class="resource-link" href="documents-seconde/trajet_de_lea.pdf" target="_blank" rel="noopener">
+              📄 Fonctions : Léa
+            </a>
+            <a class="resource-link" href="documents-seconde/recipients_et_courbes.pdf" target="_blank" rel="noopener">
+              📄 Fonctions : récipients
+            </a>
+            <a class="resource-link" href="documents-seconde/exercices_tableaux_de_variation_v3.pdf" target="_blank" rel="noopener">
+              📄 Fonctions : tableaux de variation
+            </a>
+            <a class="resource-link" href="documents-seconde/exercices_tableaux_de_variation_signes.pdf" target="_blank" rel="noopener">
+              📄 Fonctions : tableaux de signes
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Anciens devoirs</h2>
+
+      <div class="resource-list">
+        <a class="resource-link" href="documents-seconde/DS_fonction_affine_2nde_5- samedi 21 Mars 2026.pdf" target="_blank" rel="noopener">
+          📄 DS sur les fonctions affines
         </a>
-    </p>
+        <a class="resource-link" href="documents-seconde/DS_proba_modifie_Avril_2026.pdf" target="_blank" rel="noopener">
+          📄 DS sur les probabilités et les équations quotient
+        </a>
+        <a class="resource-link" href="documents-seconde/DS_2nde_ancien.pdf" target="_blank" rel="noopener">
+          📄 DS sur les vecteurs
+        </a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Devoirs de l’année en cours · 2026/27</h2>
+
+      <div class="resource-list">
+        <a class="resource-link" href="documents-seconde/interroarithm.pdf" target="_blank" rel="noopener">
+          📄 Interrogation d’arithmétique
+        </a>
+        <a class="resource-link" href="documents-seconde/correctioninterro1.pdf" target="_blank" rel="noopener">
+          📄 Correction de l’interrogation d’arithmétique
+        </a>
+        <a class="resource-link" href="documents-seconde/DS_2nde_arithmtique.pdf" target="_blank" rel="noopener">
+          📄 DS1 · Arithmétique
+        </a>
+        <a class="resource-link" href="documents-seconde/correc.pdf" target="_blank" rel="noopener">
+          📄 Correction du DS1 · Arithmétique
+        </a>
+        <a class="resource-link" href="documents-seconde/interrogation_calcul_mental_seconde.pdf" target="_blank" rel="noopener">
+          📄 Interrogation de calcul mental
+        </a>
+        <a class="resource-link" href="documents-seconde/documents-seconde/ds_vecteurs_enonce.pdf" target="_blank" rel="noopener">
+          📄 DS sur les vecteurs
+        </a>
+        <a class="resource-link" href="documents-seconde/ds_calcul_litteral.pdf" target="_blank" rel="noopener">
+          📄 DS sur les identités remarquables et les développements
+        </a>
+        <a class="resource-link" href="documents-seconde/ds_calcul_litteral_corrige.pdf" target="_blank" rel="noopener">
+          📄 Correction du DS sur les identités remarquables et les développements
+        </a>
+        <a class="resource-link" href="documents-seconde/lecture_graphique_interro.pdf" target="_blank" rel="noopener">
+          📄 Interrogation de lecture graphique · Fonctions
+        </a>
+      </div>
+    </section>
+
+    <section class="card videos">
+      <h2>Vidéos</h2>
+
+      <div class="resource-list">
+        <a class="resource-link" href="https://www.youtube.com/watch?v=l0qFnJ46ZF0" target="_blank" rel="noopener">
+          ▶️ Les quadrilatères : définitions et propriétés
+        </a>
+        <a class="resource-link" href="https://www.youtube.com/watch?v=FMpcZWFyiJQ" target="_blank" rel="noopener">
+          ▶️ Produit d’un vecteur par un réel : définitions et propriétés
+        </a>
+      </div>
+    </section>
+
+    <footer>Mathématiques · Classe de Seconde</footer>
+  </main>
 </body>
 </html>
