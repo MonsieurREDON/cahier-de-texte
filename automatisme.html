@@ -1,225 +1,298 @@
-re<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <title>Automatismes</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#245b82">
+  <title>Automatismes — Mathématiques</title>
+
+  <style>
+    :root {
+      --ink: #263440;
+      --paper: #f4f8fa;
+      --line: #dce6ec;
+      --blue: #347ba0;
+      --orange: #e98135;
+      --green: #2fc878;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    a {
+      color: #17618a;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: #b36526;
+    }
+
+    .top {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px 24px;
+    }
+
+    .back {
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+    }
+
+    header {
+      color: white;
+      background: linear-gradient(120deg, #245b82, #347ba0);
+    }
+
+    .hero {
+      max-width: 1000px;
+      margin: auto;
+      padding: 38px 24px 44px;
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: #d8edf8;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.17em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.4rem, 6vw, 4rem);
+      line-height: 1.08;
+      letter-spacing: -0.04em;
+    }
+
+    .hero p:last-child {
+      margin: 12px 0 0;
+      color: #e8f4fa;
+      font-size: 1.08rem;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: -18px auto 60px;
+      padding: 0 24px;
+      position: relative;
+    }
+
+    .level {
+      margin: 18px 0;
+      padding: 26px 30px;
+      background: white;
+      border: 1px solid var(--line);
+      border-top: 6px solid;
+      border-radius: 16px;
+      box-shadow: 0 8px 26px #18354a0a;
+    }
+
+    .level-seconde {
+      border-top-color: var(--blue);
+    }
+
+    .level-premiere {
+      border-top-color: var(--orange);
+    }
+
+    .level-terminale {
+      border-top-color: var(--green);
+    }
+
+    h2 {
+      margin: 0 0 5px;
+      color: #18364f;
+      font-size: 1.5rem;
+    }
+
+    .level-description {
+      margin: 0 0 20px;
+      color: #647987;
+    }
+
+    h3 {
+      margin: 0 0 12px;
+      color: #18364f;
+      font-size: 1.05rem;
+    }
+
+    .resource-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+    }
+
+    .resource-link {
+      display: block;
+      padding: 12px 15px;
+      background: #f2f8fb;
+      border: 1px solid #dfeaf0;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: background-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .level-premiere .resource-link {
+      background: #fff8f1;
+      border-color: #f2e5d9;
+    }
+
+    .level-terminale .resource-link {
+      background: #f2faf6;
+      border-color: #dcefe5;
+    }
+
+    .resource-link:hover {
+      transform: translateY(-2px);
+    }
+
+    .level-seconde .resource-link:hover {
+      background: #e8f3f8;
+    }
+
+    .level-premiere .resource-link:hover {
+      background: #fff0e3;
+    }
+
+    .level-terminale .resource-link:hover {
+      background: #e6f6ed;
+    }
+
+    .subsection {
+      margin-top: 22px;
+    }
+
+    footer {
+      margin: 24px 0 0;
+      color: #647987;
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      .top {
+        padding: 16px 18px;
+      }
+
+      .hero {
+        padding: 30px 20px 36px;
+      }
+
+      main {
+        padding: 0 14px;
+      }
+
+      .level {
+        padding: 21px 19px;
+      }
+
+      .resource-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
+
 <body>
-        <a href="index.html">← RETOUR À LA PAGE précédente </a>
-    <br>
+  <nav class="top">
+    <a class="back" href="index.html">← Retour à la page précédente</a>
+  </nav>
 
-    <h2 style="color: blue; font-weight: normal; display: inline-block; padding: 6px 12px; border: 1px solid #ccc; background-color: #f4f6f8; border-radius: 6px;">
-    SECONDE
-</h2>
-        <h3>Course aux nombres</h3>
-        <a href="documents-seconde/CAN1.png" target="_blank">
-            📄 can1
-        </a>
-        <br>
-        <a href="documents-seconde/CAN2.png" target="_blank">
-            📄 can2
-        </a>
-        <br>
-        <a href="documents-seconde/CAN3.png" target="_blank">
-            📄 can3
-        </a>
-        <br>
-            <a href="documents-seconde/can4.png" target="_blank">
-            📄 can4
-        </a>
-    <br>
-        <a href="documents-seconde/can.png" target="_blank">
-            📄 can5
-        </a>
-    <br>
-        <a href="documents-seconde/calculmentalarithm.png" target="_blank">
-            📄 can_arithmétique
-        </a>
-    <br>
-    <a href="documents-seconde/3eme.png" target="_blank">
-            📄 can6
-        </a>
-    <br>
-    <a href="documents-seconde/Cap.png" target="_blank">
-            📄 can7
-        </a>
-    <br>
-    <a href="documents-seconde/CAN11.png" target="_blank">
-            📄 can8
-        </a>
-    <br>
-    <a href="documents-seconde/CAN12.png" target="_blank">
-            📄 can9
-        </a>
-    <br>
-    <a href="documents-seconde/CAN13.png" target="_blank">
-            📄 can10
-        </a>
-    <br>
-    <a href="documents-seconde/CAN15.png" target="_blank">
-            📄 can11
-        </a>
-    <br>
-    <a href="documents-seconde/CAN16.png" target="_blank">
-            📄 can12
-        </a>
-    <br>
-    <a href="documents-seconde/CAN14.png" target="_blank">
-            📄 can13
-        </a>
-    <br>
-    <a href="documents-seconde/CAN17.png" target="_blank">
-            📄 can14
-        </a>
-    <br>
-     <a href="documents-seconde/ment1.png" target="_blank">
-            📄 can15
-        </a>
-    <br>
-     <a href="documents-seconde/ment2.png" target="_blank">
-            📄 can16
-        </a>
-    <br>
-     <a href="documents-seconde/ment3.png" target="_blank">
-            📄 can17
-        </a>
-    <br>
-     <a href="documents-seconde/ment4.png" target="_blank">
-            📄 can18
-        </a>
-    <br>
-     <a href="documents-seconde/ment5.png" target="_blank">
-            📄 can19
-        </a>
-    <br>
-    
-   <h2 style="color: blue; font-weight: normal; display: inline-block; padding: 6px 12px; border: 1px solid #ccc; background-color: #f4f6f8; border-radius: 6px;">
-    PREMIERE
-</h2>
-    <h3>Course aux nombres</h3>
-        <a href="documents-premiere/CAN1.png" target="_blank">
-            📄 CAN1
-        </a>
-        <br>
-        <a href="documents-premiere/CAN2.png" target="_blank">
-            📄 CAN2
-        </a>
-     <br>
-        <a href="documents-premiere/CAN3.png" target="_blank">
-            📄 CAN3
-        </a>
-      <br>
-    <a href="documents-premiere/1.png" target="_blank">
-            📄 CAN4
-        </a>
-      <br>
-    <a href="documents-premiere/2.png" target="_blank">
-            📄 CAN5
-        </a>
-      <br>
-    <a href="documents-seconde/Capture.png" target="_blank">
-            📄 CAN6
-        </a>
-    <br>
-    <a href="documents-premiere/can1.png" target="_blank">
-            📄 CAN7
-        </a>
-    <br>
-        <a href="documents-premiere/can2.png" target="_blank">
-            📄 CAN8
-        </a>
-    <br>
-    <a href="documents-premiere/Capt.png" target="_blank">
-            📄 CAN9
-        </a>
-    <br>
-    <a href="documents-premiere/Cap.png" target="_blank">
-            📄 CAN10
-        </a>
-    <br>
-    <a href="documents-premiere/calc1.png" target="_blank">
-            📄 CAN11
-        </a>
-    <br>
-    <a href="documents-premiere/calc2.png" target="_blank">
-            📄 CAN12
-        </a>
-    <br>
-    <a href="documents-premiere/calc3.png" target="_blank">
-            📄 CAN13
-        </a>
-    <br>
-    <a href="documents-premiere/calc3.png" target="_blank">
-            📄 CAN13
-        </a>
-    <br>
+  <header>
+    <div class="hero">
+      <p class="eyebrow">Entraînement</p>
+      <h1>Automatismes</h1>
+      <p>Course aux nombres et calcul mental</p>
+    </div>
+  </header>
 
-    <h2 style="color: blue; font-weight: normal; display: inline-block; padding: 6px 12px; border: 1px solid #ccc; background-color: #f4f6f8; border-radius: 6px;">
-    TERMINALE
-</h2>
-    <br>
+  <main>
+    <section class="level level-seconde">
+      <h2>Seconde</h2>
+      <p class="level-description">Course aux nombres</p>
 
-        <a href="documents-terminale/seance_1.png" target="_blank">
-            📄 séance 1
-        </a>
-    <br>
+      <div class="resource-grid">
+        <a class="resource-link" href="documents-seconde/CAN1.png" target="_blank" rel="noopener">📄 CAN 1</a>
+        <a class="resource-link" href="documents-seconde/CAN2.png" target="_blank" rel="noopener">📄 CAN 2</a>
+        <a class="resource-link" href="documents-seconde/CAN3.png" target="_blank" rel="noopener">📄 CAN 3</a>
+        <a class="resource-link" href="documents-seconde/can4.png" target="_blank" rel="noopener">📄 CAN 4</a>
+        <a class="resource-link" href="documents-seconde/can.png" target="_blank" rel="noopener">📄 CAN 5</a>
+        <a class="resource-link" href="documents-seconde/calculmentalarithm.png" target="_blank" rel="noopener">📄 CAN arithmétique</a>
+        <a class="resource-link" href="documents-seconde/3eme.png" target="_blank" rel="noopener">📄 CAN 6</a>
+        <a class="resource-link" href="documents-seconde/Cap.png" target="_blank" rel="noopener">📄 CAN 7</a>
+        <a class="resource-link" href="documents-seconde/CAN11.png" target="_blank" rel="noopener">📄 CAN 8</a>
+        <a class="resource-link" href="documents-seconde/CAN12.png" target="_blank" rel="noopener">📄 CAN 9</a>
+        <a class="resource-link" href="documents-seconde/CAN13.png" target="_blank" rel="noopener">📄 CAN 10</a>
+        <a class="resource-link" href="documents-seconde/CAN15.png" target="_blank" rel="noopener">📄 CAN 11</a>
+        <a class="resource-link" href="documents-seconde/CAN16.png" target="_blank" rel="noopener">📄 CAN 12</a>
+        <a class="resource-link" href="documents-seconde/CAN14.png" target="_blank" rel="noopener">📄 CAN 13</a>
+        <a class="resource-link" href="documents-seconde/CAN17.png" target="_blank" rel="noopener">📄 CAN 14</a>
+        <a class="resource-link" href="documents-seconde/ment1.png" target="_blank" rel="noopener">📄 CAN 15</a>
+        <a class="resource-link" href="documents-seconde/ment2.png" target="_blank" rel="noopener">📄 CAN 16</a>
+        <a class="resource-link" href="documents-seconde/ment3.png" target="_blank" rel="noopener">📄 CAN 17</a>
+        <a class="resource-link" href="documents-seconde/ment4.png" target="_blank" rel="noopener">📄 CAN 18</a>
+        <a class="resource-link" href="documents-seconde/ment5.png" target="_blank" rel="noopener">📄 CAN 19</a>
+      </div>
+    </section>
 
-        <a href="documents-terminale/seance_2.png" target="_blank">
-            📄 séance 2
-        </a>
-    <br>
+    <section class="level level-premiere">
+      <h2>Première</h2>
+      <p class="level-description">Course aux nombres</p>
 
-        <a href="documents-terminale/seance_3.png" target="_blank">
-            📄 séance 3
-        </a>
-    <br>
-        <a href="documents-terminale/ecran.png" target="_blank">
-            📄 séance 4
-        </a>
-    <br>
-    <a href="documents-terminale/sea1.png" target="_blank">
-            📄 séance 5
-        </a>
-    <br>
-    <a href="documents-terminale/sea2.png" target="_blank">
-            📄 séance 6
-        </a>
-    <br>
-    <a href="documents-terminale/sea3.png" target="_blank">
-            📄 séance 7
-        </a>
-    <br>
-    <a href="documents-terminale/documents-terminale/Capturedcran2026-12-2111.09.54.png" target="_blank">
-            📄 séance 8
-        </a>
-    <br>
+      <div class="resource-grid">
+        <a class="resource-link" href="documents-premiere/CAN1.png" target="_blank" rel="noopener">📄 CAN 1</a>
+        <a class="resource-link" href="documents-premiere/CAN2.png" target="_blank" rel="noopener">📄 CAN 2</a>
+        <a class="resource-link" href="documents-premiere/CAN3.png" target="_blank" rel="noopener">📄 CAN 3</a>
+        <a class="resource-link" href="documents-premiere/1.png" target="_blank" rel="noopener">📄 CAN 4</a>
+        <a class="resource-link" href="documents-premiere/2.png" target="_blank" rel="noopener">📄 CAN 5</a>
+        <a class="resource-link" href="documents-seconde/Capture.png" target="_blank" rel="noopener">📄 CAN 6</a>
+        <a class="resource-link" href="documents-premiere/can1.png" target="_blank" rel="noopener">📄 CAN 7</a>
+        <a class="resource-link" href="documents-premiere/can2.png" target="_blank" rel="noopener">📄 CAN 8</a>
+        <a class="resource-link" href="documents-premiere/Capt.png" target="_blank" rel="noopener">📄 CAN 9</a>
+        <a class="resource-link" href="documents-premiere/Cap.png" target="_blank" rel="noopener">📄 CAN 10</a>
+        <a class="resource-link" href="documents-premiere/calc1.png" target="_blank" rel="noopener">📄 CAN 11</a>
+        <a class="resource-link" href="documents-premiere/calc2.png" target="_blank" rel="noopener">📄 CAN 12</a>
+        <a class="resource-link" href="documents-premiere/calc3.png" target="_blank" rel="noopener">📄 CAN 13</a>
+        <a class="resource-link" href="documents-premiere/calc3.png" target="_blank" rel="noopener">📄 CAN 13 · deuxième lien fourni</a>
+      </div>
+    </section>
 
-        <a href="documents-terminale/Capturedcran2026-12-2111.10.01.png" target="_blank">
-            📄 séance 9
-        </a>
-    <br>
+    <section class="level level-terminale">
+      <h2>Terminale</h2>
+      <p class="level-description">Séances d’automatismes</p>
 
-        <a href="documents-terminale/Capture11.10.07.png" target="_blank">
-            📄 séance 10
-        </a>
-    <br>
-        <a href="documents-terminale/Captur11.12.23.png" target="_blank">
-            📄 séance 11
-        </a>
-    <br>
-    <a href="documents-terminale/Captur11.12.23.png" target="_blank">
-            📄 séance 12
-        </a>
-    <br>
-    <a href="documents-terminale/Capture12.36.png" target="_blank">
-            📄 séance 13
-        </a>
-    <br>
-    <a href="documents-terminale/Captu42.png" target="_blank">
-            📄 séance 14
-        </a>
-    <br>
+      <div class="resource-grid">
+        <a class="resource-link" href="documents-terminale/seance_1.png" target="_blank" rel="noopener">📄 Séance 1</a>
+        <a class="resource-link" href="documents-terminale/seance_2.png" target="_blank" rel="noopener">📄 Séance 2</a>
+        <a class="resource-link" href="documents-terminale/seance_3.png" target="_blank" rel="noopener">📄 Séance 3</a>
+        <a class="resource-link" href="documents-terminale/ecran.png" target="_blank" rel="noopener">📄 Séance 4</a>
+        <a class="resource-link" href="documents-terminale/sea1.png" target="_blank" rel="noopener">📄 Séance 5</a>
+        <a class="resource-link" href="documents-terminale/sea2.png" target="_blank" rel="noopener">📄 Séance 6</a>
+        <a class="resource-link" href="documents-terminale/sea3.png" target="_blank" rel="noopener">📄 Séance 7</a>
+        <a class="resource-link" href="documents-terminale/documents-terminale/Capturedcran2026-12-2111.09.54.png" target="_blank" rel="noopener">📄 Séance 8</a>
+        <a class="resource-link" href="documents-terminale/Capturedcran2026-12-2111.10.01.png" target="_blank" rel="noopener">📄 Séance 9</a>
+        <a class="resource-link" href="documents-terminale/Capture11.10.07.png" target="_blank" rel="noopener">📄 Séance 10</a>
+        <a class="resource-link" href="documents-terminale/Captur11.12.23.png" target="_blank" rel="noopener">📄 Séance 11</a>
+        <a class="resource-link" href="documents-terminale/Captur11.12.23.png" target="_blank" rel="noopener">📄 Séance 12</a>
+        <a class="resource-link" href="documents-terminale/Capture12.36.png" target="_blank" rel="noopener">📄 Séance 13</a>
+        <a class="resource-link" href="documents-terminale/Captu42.png" target="_blank" rel="noopener">📄 Séance 14</a>
+      </div>
+    </section>
 
-
+    <footer>Mathématiques · Automatismes</footer>
+  </main>
 </body>
 </html>
