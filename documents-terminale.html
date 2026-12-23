@@ -1,162 +1,360 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <title>Documents Terminale</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2fc878">
+  <title>Documents — Terminale Option Maths Expertes</title>
+
+  <style>
+    :root {
+      --ink: #263440;
+      --navy: #18364f;
+      --green: #2fc878;
+      --paper: #f4f8fa;
+      --line: #dce6ec;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    a {
+      color: #17618a;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: #18764f;
+    }
+
+    .top {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px 24px;
+    }
+
+    .back {
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+    }
+
+    header {
+      background: var(--green);
+      color: white;
+    }
+
+    .hero {
+      max-width: 1000px;
+      margin: auto;
+      padding: 38px 24px 44px;
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: #eafff2;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.17em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.4rem, 6vw, 4rem);
+      line-height: 1.08;
+      letter-spacing: -0.04em;
+    }
+
+    .hero p:last-child {
+      margin: 12px 0 0;
+      color: #f0fff6;
+      font-size: 1.08rem;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: -18px auto 60px;
+      padding: 0 24px;
+      position: relative;
+    }
+
+    .card {
+      margin: 18px 0;
+      padding: 26px 30px;
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: 0 8px 26px #18354a0a;
+    }
+
+    h2 {
+      margin: 0 0 16px;
+      color: var(--navy);
+      font-size: 1.35rem;
+    }
+
+    h3 {
+      margin: 24px 0 12px;
+      padding-bottom: 8px;
+      color: var(--navy);
+      font-size: 1.05rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    h3:first-of-type {
+      margin-top: 0;
+    }
+
+    .resource-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .resource-link {
+      display: block;
+      padding: 12px 15px;
+      background: #f2faf6;
+      border: 1px solid #dcefe5;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: background-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .resource-link:hover {
+      background: #e6f6ed;
+      transform: translateX(2px);
+    }
+
+    .chapter {
+      margin-top: 24px;
+    }
+
+    .chapter h3 {
+      margin-top: 0;
+    }
+
+    .videos .resource-link {
+      background: #f8fafb;
+      border-color: #e4eaee;
+    }
+
+    footer {
+      margin: 24px 0 0;
+      color: #647987;
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      .top {
+        padding: 16px 18px;
+      }
+
+      .hero {
+        padding: 30px 20px 36px;
+      }
+
+      main {
+        padding: 0 14px;
+      }
+
+      .card {
+        padding: 21px 19px;
+      }
+
+      .resource-link {
+        padding: 11px 12px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-        <a href="terminale.html">← RETOUR à LA PAGE "Terminale"</a>
-    </p>
+  <nav class="top">
+    <a class="back" href="terminale.html">← Retour à la page Terminale</a>
+  </nav>
 
-    <h2 style="color: blue; font-weight: normal; display: inline-block; padding: 6px 12px; border: 1px solid #ccc; background-color: #f4f6f8; border-radius: 6px;">
-    PDF
-</h2>
-    <br>
-    <a href="documents-terminale/Programme Option Maths Expertes.pdf" target="_blank">
-            📄 Programme officiel
-        </a>
-    <br>
-    <a href="documents-terminale/intro_nb_cplx.pdf" target="_blank">
-            📄 introduction aux nombres complexes
-        </a>
-    <br>
-    <a href="documents-terminale/nb_clx__pt_de_vue_algebrique.pdf" target="_blank">
-            📄 Nombres complexes 1 / point de vue algébrique (cours)
-        </a>
-    <br>
-    <a href="documents-terminale/exchap1.pdf" target="_blank">
-            📄 Nombres complexes 1 / point de vue algébrique (exercices)
-        </a>
-    <br>
-    <a href="documents-terminale/divisibilit.pdf" target="_blank">
-            📄 fiche divisibilité, division euclidienne (cours)
-        </a>
-    <br>
-    <a href="documents-terminale/exos_div.pdf" target="_blank">
-            📄 fiche divisibilité, division euclidienne (exercices)
-        </a>
-    <br>
-    <a href="documents-terminale/factorielle.pdf" target="_blank">
-            📄 fiche Factorielle (cours)
-        </a>
-    <br>
-    <a href="documents-terminale/exercices_factorielle-2.pdf" target="_blank">
-            📄 fiche Factorielle (exercices)
-        </a>
-    <br>
-    <a href="documents-terminale/congruences.pdf" target="_blank">
-            📄 fiche Congruence (cours)
-        </a>
-    <br>
-    <a href="documents-terminale/exercicescongruences.pdf" target="_blank">
-            📄 fiche Congruence (exercices)
-        </a>
-        <br>
-    <a href="documents-terminale/PGCD.pdf" target="_blank">
-            📄 fiche PGCD (cours)
-        </a>
-    <br>
-    <a href="documents-terminale/exercices_pgcd_euclide.pdf" target="_blank">
-            📄 fiche PGCD (exercices)
-        </a>
-    <br>
-    <a href="documents-terminale/cours_clx_geom.pdf" target="_blank">
-            📄 Nombres complexes 2 / point de vue géométrique (cours)
-        </a>
-    <br>
-    <a href="documents-terminale/exercices_complexes_geometrique.pdf" target="_blank">
-            📄 Nombres complexes 2 / point de vue géométrique (exercices)
-        </a>
-    <br>
+  <header>
+    <div class="hero">
+      <p class="eyebrow">Cours &amp; ressources</p>
+      <h1>Documents de Terminale</h1>
+      <p>Option Maths Expertes</p>
+    </div>
+  </header>
 
-    
-        <h3>Anciens devoirs</h3>
+  <main>
+    <section class="card">
+      <h2>Cours et exercices</h2>
 
-        
-        <a href="documents-terminale/interro10.pdf" target="_blank">
-            📄 première interrogation de l'année 2025/26 sur les nombres complexes.
+      <div class="resource-list">
+        <a class="resource-link" href="documents-terminale/Programme Option Maths Expertes.pdf" target="_blank" rel="noopener">
+          📄 Programme officiel
         </a>
-       <br>
-     <a href="documents-terminale/DS_maths_expertes-7.pdf" target="_blank">
-            📄 DS sur les nombres premiers et les complexes
-        </a>
-    <br>
-     <a href="documents-terminale/interrog11.pdf" target="_blank">
-            📄 interrogation (divisibilité, congruence)
-        </a>
-    <br>
-     <a href="documents-terminale/DSmathsexpertecplxDE.pdf" target="_blank">
-            📄 Devoir (divisibilité, congruence, nombres complexes)
+        <a class="resource-link" href="documents-terminale/intro_nb_cplx.pdf" target="_blank" rel="noopener">
+          📄 Introduction aux nombres complexes
         </a>
 
-    
-        <h3>Devoirs de l'année en cours (2026/27)</h3>
-    <a href="documents-terminale/interrocplx.pdf" target="_blank">
-            📄 interrogation n°1 (Complexes)
-        </a>
-    <br>
-        <a href="documents-terminale/corrig.pdf" target="_blank">
-            📄 corrigé interrogation n°1.
-        </a>
-    
-    <br>
-    <a href="documents-terminale/interro_congruences_2_sujet.pdf" target="_blank">
-            📄 interrogation n°2 (Arithmétique)
-        </a>
-    <br>
-    <a href="documents-terminale/interro_congruences_2_corrige.pdf" target="_blank">
-            📄 corrigé interrogation n°2
-        </a>
-    <br>
-    <a href="documents-terminale/DM1.pdf" target="_blank">
-            📄 DM1
-        </a>
-    <br>
-    <a href="documents-terminale/DM_Toussaint_complexes.pdf" target="_blank">
-            📄 DM2
-        </a>
-    <br>
-    <a href="documents-terminale/pb_F-3.pdf" target="_blank">
-            📄 DS1 (complexes et arithmétique)
-        </a>
-    <br>
-    <a href="documents-terminale/Corrige_DS_expertes_complexes_arithmetique.pdf" target="_blank">
-            📄 correction (DS1 - complexes et arithmétique)
-        </a>
-    <br>
-    <a href="documents-terminale/DS_expertes_remplacement_enonce.pdf" target="_blank">
-            📄 DS complex+arithm (2)
-        </a>
-    <br>
-    <a href="documents-terminale/DS_expertes_remplacement_corrige.pdf" target="_blank">
-            📄 corrigé
-        </a>
-    <br>
-    <a href="documents-terminale/Devoir_Maison_Complexes.pdf" target="_blank">
-            📄 DM3 (pour 4/1/2027)
-        </a>
-    <br>
+        <div class="chapter">
+          <h3>Nombres complexes 1 · Point de vue algébrique</h3>
+          <div class="resource-list">
+            <a class="resource-link" href="documents-terminale/nb_clx__pt_de_vue_algebrique.pdf" target="_blank" rel="noopener">
+              📄 Cours
+            </a>
+            <a class="resource-link" href="documents-terminale/exchap1.pdf" target="_blank" rel="noopener">
+              📄 Exercices
+            </a>
+          </div>
+        </div>
 
-    <h2 style="color: blue; font-weight: normal; display: inline-block; padding: 6px 12px; border: 1px solid #ccc; background-color: #f4f6f8; border-radius: 6px;">
-    Vidéos
-</h2>
+        <div class="chapter">
+          <h3>Divisibilité et division euclidienne</h3>
+          <div class="resource-list">
+            <a class="resource-link" href="documents-terminale/divisibilit.pdf" target="_blank" rel="noopener">
+              📄 Cours
+            </a>
+            <a class="resource-link" href="documents-terminale/exos_div.pdf" target="_blank" rel="noopener">
+              📄 Exercices
+            </a>
+          </div>
+        </div>
 
-    <p>
-        <a href="https://www.youtube.com/watch?v=-Xjs0Lx9Fi0" target="_blank">
-        ▶️ un exercice (sur les sommes) résolu par récurrence 
-        </a>
-    </p>
-    <p>
-        <a href="https://www.youtube.com/watch?v=bDReglXusAI" target="_blank">
-        ▶️ démonstration de la formule du binôme par récurrence 
-        </a>
-    </p>
-    
-     <p>
-        <a href="https://www.youtube.com/watch?v=xjVk0Aa2f8o" target="_blank">
-        ▶️ inverse de a modulo n 
-        </a>
-    </p>
+        <div class="chapter">
+          <h3>Factorielle</h3>
+          <div class="resource-list">
+            <a class="resource-link" href="documents-terminale/factorielle.pdf" target="_blank" rel="noopener">
+              📄 Cours
+            </a>
+            <a class="resource-link" href="documents-terminale/exercices_factorielle-2.pdf" target="_blank" rel="noopener">
+              📄 Exercices
+            </a>
+          </div>
+        </div>
 
+        <div class="chapter">
+          <h3>Congruences</h3>
+          <div class="resource-list">
+            <a class="resource-link" href="documents-terminale/congruences.pdf" target="_blank" rel="noopener">
+              📄 Cours
+            </a>
+            <a class="resource-link" href="documents-terminale/exercicescongruences.pdf" target="_blank" rel="noopener">
+              📄 Exercices
+            </a>
+          </div>
+        </div>
+
+        <div class="chapter">
+          <h3>PGCD</h3>
+          <div class="resource-list">
+            <a class="resource-link" href="documents-terminale/PGCD.pdf" target="_blank" rel="noopener">
+              📄 Cours
+            </a>
+            <a class="resource-link" href="documents-terminale/exercices_pgcd_euclide.pdf" target="_blank" rel="noopener">
+              📄 Exercices
+            </a>
+          </div>
+        </div>
+
+        <div class="chapter">
+          <h3>Nombres complexes 2 · Point de vue géométrique</h3>
+          <div class="resource-list">
+            <a class="resource-link" href="documents-terminale/cours_clx_geom.pdf" target="_blank" rel="noopener">
+              📄 Cours
+            </a>
+            <a class="resource-link" href="documents-terminale/exercices_complexes_geometrique.pdf" target="_blank" rel="noopener">
+              📄 Exercices
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Devoirs des années précédentes</h2>
+
+      <div class="resource-list">
+        <a class="resource-link" href="documents-terminale/interro10.pdf" target="_blank" rel="noopener">
+          📄 Première interrogation de l’année 2025/26 sur les nombres complexes
+        </a>
+        <a class="resource-link" href="documents-terminale/DS_maths_expertes-7.pdf" target="_blank" rel="noopener">
+          📄 DS sur les nombres premiers et les complexes
+        </a>
+        <a class="resource-link" href="documents-terminale/interrog11.pdf" target="_blank" rel="noopener">
+          📄 Interrogation : divisibilité et congruences
+        </a>
+        <a class="resource-link" href="documents-terminale/DSmathsexpertecplxDE.pdf" target="_blank" rel="noopener">
+          📄 Devoir : divisibilité, congruences et nombres complexes
+        </a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Devoirs de l’année en cours · 2026/27</h2>
+
+      <div class="resource-list">
+        <a class="resource-link" href="documents-terminale/interrocplx.pdf" target="_blank" rel="noopener">
+          📄 Interrogation n°1 · Complexes
+        </a>
+        <a class="resource-link" href="documents-terminale/corrig.pdf" target="_blank" rel="noopener">
+          📄 Correction de l’interrogation n°1
+        </a>
+        <a class="resource-link" href="documents-terminale/interro_congruences_2_sujet.pdf" target="_blank" rel="noopener">
+          📄 Interrogation n°2 · Arithmétique
+        </a>
+        <a class="resource-link" href="documents-terminale/interro_congruences_2_corrige.pdf" target="_blank" rel="noopener">
+          📄 Correction de l’interrogation n°2
+        </a>
+        <a class="resource-link" href="documents-terminale/DM1.pdf" target="_blank" rel="noopener">
+          📄 DM1
+        </a>
+        <a class="resource-link" href="documents-terminale/DM_Toussaint_complexes.pdf" target="_blank" rel="noopener">
+          📄 DM2
+        </a>
+        <a class="resource-link" href="documents-terminale/pb_F-3.pdf" target="_blank" rel="noopener">
+          📄 DS1 · Complexes et arithmétique
+        </a>
+        <a class="resource-link" href="documents-terminale/Corrige_DS_expertes_complexes_arithmetique.pdf" target="_blank" rel="noopener">
+          📄 Correction du DS1 · Complexes et arithmétique
+        </a>
+        <a class="resource-link" href="documents-terminale/DS_expertes_remplacement_enonce.pdf" target="_blank" rel="noopener">
+          📄 DS de remplacement · Énoncé
+        </a>
+        <a class="resource-link" href="documents-terminale/DS_expertes_remplacement_corrige.pdf" target="_blank" rel="noopener">
+          📄 DS de remplacement · Correction
+        </a>
+        <a class="resource-link" href="documents-terminale/Devoir_Maison_Complexes.pdf" target="_blank" rel="noopener">
+          📄 DM3 · À rendre pour le 4 janvier 2027
+        </a>
+      </div>
+    </section>
+
+    <section class="card videos">
+      <h2>Vidéos</h2>
+
+      <div class="resource-list">
+        <a class="resource-link" href="https://www.youtube.com/watch?v=-Xjs0Lx9Fi0" target="_blank" rel="noopener">
+          ▶️ Un exercice sur les sommes résolu par récurrence
+        </a>
+        <a class="resource-link" href="https://www.youtube.com/watch?v=bDReglXusAI" target="_blank" rel="noopener">
+          ▶️ Démonstration de la formule du binôme par récurrence
+        </a>
+        <a class="resource-link" href="https://www.youtube.com/watch?v=xjVk0Aa2f8o" target="_blank" rel="noopener">
+          ▶️ Inverse de a modulo n
+        </a>
+      </div>
+    </section>
+
+    <footer>Mathématiques · Classe de Terminale</footer>
+  </main>
 </body>
 </html>
