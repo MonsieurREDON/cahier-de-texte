@@ -54,10 +54,19 @@
       color: white;
     }
 
-    .hero {
-      max-width: 1000px;
+    .header-inner {
+      max-width: 1100px;
+      min-height: 250px;
       margin: auto;
-      padding: 38px 24px 44px;
+      padding: 30px 24px;
+      display: flex;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .hero {
+      flex: 0 0 40%;
+      padding: 10px 0;
     }
 
     .eyebrow {
@@ -71,7 +80,7 @@
 
     h1 {
       margin: 0;
-      font-size: clamp(2.4rem, 6vw, 4rem);
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
       line-height: 1.08;
       letter-spacing: -0.04em;
     }
@@ -80,6 +89,44 @@
       margin: 12px 0 0;
       color: #fff8f1;
       font-size: 1.08rem;
+    }
+
+    .header-portraits {
+      display: flex;
+      flex: 1;
+      align-items: center;
+      justify-content: space-around;
+      gap: 24px;
+    }
+
+    .header-person {
+      flex: 1;
+      max-width: 210px;
+      color: white;
+      text-align: center;
+      font-size: 0.95rem;
+      line-height: 1.35;
+    }
+
+    .header-person img {
+      display: block;
+      width: min(14vw, 155px);
+      height: min(14vw, 155px);
+      min-width: 112px;
+      min-height: 112px;
+      margin: 0 auto 9px;
+      border: 3px solid #ffffffc9;
+      border-radius: 20px;
+      object-fit: cover;
+      object-position: top;
+      box-shadow: 0 8px 20px #59300f30;
+    }
+
+    .header-person span {
+      display: block;
+      margin-top: 4px;
+      color: #fff3e8;
+      font-size: 0.85rem;
     }
 
     main {
@@ -105,9 +152,15 @@
     }
 
     h3 {
-      margin: 0 0 12px;
+      margin: 24px 0 12px;
+      padding-bottom: 8px;
       color: var(--navy);
       font-size: 1.05rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .chapter:first-of-type {
+      margin-top: 0;
     }
 
     .resource-list {
@@ -134,15 +187,6 @@
       margin-top: 24px;
     }
 
-    .chapter:first-of-type {
-      margin-top: 0;
-    }
-
-    .chapter h3 {
-      padding-bottom: 8px;
-      border-bottom: 1px solid var(--line);
-    }
-
     .videos .resource-link {
       background: #f8fafb;
       border-color: #e4eaee;
@@ -155,13 +199,38 @@
       text-align: center;
     }
 
-    @media (max-width: 600px) {
-      .top {
-        padding: 16px 18px;
+    @media (max-width: 700px) {
+      .header-inner {
+        padding: 26px 20px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
       }
 
       .hero {
-        padding: 30px 20px 36px;
+        flex-basis: auto;
+      }
+
+      .header-portraits {
+        justify-content: space-around;
+        gap: 12px;
+      }
+
+      .header-person {
+        font-size: 0.85rem;
+      }
+
+      .header-person img {
+        width: min(30vw, 130px);
+        height: min(30vw, 130px);
+        min-width: 0;
+        min-height: 0;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .top {
+        padding: 16px 18px;
       }
 
       main {
@@ -185,10 +254,30 @@
   </nav>
 
   <header>
-    <div class="hero">
-      <p class="eyebrow">Cours &amp; ressources</p>
-      <h1>Documents de Première</h1>
-      <p>Spécialité mathématiques</p>
+    <div class="header-inner">
+      <div class="hero">
+        <p class="eyebrow">Cours &amp; ressources</p>
+        <h1>Documents de Première</h1>
+        <p>Spécialité mathématiques</p>
+      </div>
+
+      <div class="header-portraits">
+        <div class="header-person">
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Kolmogorov_Andrey.png"
+            alt="Portrait d’Andreï Kolmogorov">
+          <b>Andreï Kolmogorov</b>
+          <span>1903–1987</span>
+        </div>
+
+        <div class="header-person">
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Thales.jpg"
+            alt="Portrait de Thalès de Milet">
+          <b>Thalès de Milet</b>
+          <span>VIIe–VIe siècles av. J.-C.</span>
+        </div>
+      </div>
     </div>
   </header>
 
@@ -204,51 +293,33 @@
         <div class="chapter">
           <h3>Chapitre 1 · Second degré</h3>
           <div class="resource-list">
-            <a class="resource-link" href="documents-premiere/chapitreun.pdf" target="_blank" rel="noopener">
-              📄 Cours
-            </a>
-            <a class="resource-link" href="documents-premiere/1ereexerciceschap1.pdf" target="_blank" rel="noopener">
-              📄 Exercices
-            </a>
-            <a class="resource-link" href="documents-premiere/corrige_second_degre.pdf" target="_blank" rel="noopener">
-              📄 Correction des premiers exercices sur le second degré
-            </a>
+            <a class="resource-link" href="documents-premiere/chapitreun.pdf" target="_blank" rel="noopener">📄 Cours</a>
+            <a class="resource-link" href="documents-premiere/1ereexerciceschap1.pdf" target="_blank" rel="noopener">📄 Exercices</a>
+            <a class="resource-link" href="documents-premiere/corrige_second_degre.pdf" target="_blank" rel="noopener">📄 Correction des premiers exercices sur le second degré</a>
           </div>
         </div>
 
         <div class="chapter">
           <h3>Chapitre 2 · Probabilité conditionnelle</h3>
           <div class="resource-list">
-            <a class="resource-link" href="documents-premiere/proba_conditions_premiere_cours.pdf" target="_blank" rel="noopener">
-              📄 Cours
-            </a>
-            <a class="resource-link" href="documents-premiere/fiche_ex_proba_.pdf" target="_blank" rel="noopener">
-              📄 Exercices
-            </a>
+            <a class="resource-link" href="documents-premiere/proba_conditions_premiere_cours.pdf" target="_blank" rel="noopener">📄 Cours</a>
+            <a class="resource-link" href="documents-premiere/fiche_ex_proba_.pdf" target="_blank" rel="noopener">📄 Exercices</a>
           </div>
         </div>
 
         <div class="chapter">
           <h3>Chapitre 3 · Suites</h3>
           <div class="resource-list">
-            <a class="resource-link" href="documents-premiere/Suites.pdf" target="_blank" rel="noopener">
-              📄 Cours
-            </a>
-            <a class="resource-link" href="documents-premiere/exercices_chapitre_suites.pdf" target="_blank" rel="noopener">
-              📄 Exercices
-            </a>
+            <a class="resource-link" href="documents-premiere/Suites.pdf" target="_blank" rel="noopener">📄 Cours</a>
+            <a class="resource-link" href="documents-premiere/exercices_chapitre_suites.pdf" target="_blank" rel="noopener">📄 Exercices</a>
           </div>
         </div>
 
         <div class="chapter">
           <h3>Chapitre 4 · Dérivation 1</h3>
           <div class="resource-list">
-            <a class="resource-link" href="documents-premiere/cours_derivation_1_nombre_derive.pdf" target="_blank" rel="noopener">
-              📄 Cours sur le nombre dérivé
-            </a>
-            <a class="resource-link" href="documents-premiere/ex_deriv1.pdf" target="_blank" rel="noopener">
-              📄 Exercices
-            </a>
+            <a class="resource-link" href="documents-premiere/cours_derivation_1_nombre_derive.pdf" target="_blank" rel="noopener">📄 Cours sur le nombre dérivé</a>
+            <a class="resource-link" href="documents-premiere/ex_deriv1.pdf" target="_blank" rel="noopener">📄 Exercices</a>
           </div>
         </div>
       </div>
@@ -258,44 +329,18 @@
       <h2>Devoirs de l’année en cours · 2026/27</h2>
 
       <div class="resource-list">
-        <a class="resource-link" href="documents-premiere/interro1.pdf" target="_blank" rel="noopener">
-          📄 Interrogation n°1
-        </a>
-        <a class="resource-link" href="documents-premiere/correctioninterro1.pdf" target="_blank" rel="noopener">
-          📄 Correction de l’interrogation n°1
-        </a>
-        <a class="resource-link" href="documents-premiere/interro_1ere.pdf" target="_blank" rel="noopener">
-          📄 Interrogation n°2
-        </a>
-        <a class="resource-link" href="documents-premiere/corri.pdf" target="_blank" rel="noopener">
-          📄 Correction de l’interrogation n°2
-        </a>
-        <a class="resource-link" href="documents-premiere/DS3.pdf" target="_blank" rel="noopener">
-          📄 DS1 · Second degré
-        </a>
-        <a class="resource-link" href="documents-premiere/correction17.pdf" target="_blank" rel="noopener">
-          📄 Correction du DS1
-        </a>
-        <a class="resource-link" href="documents-premiere/DS_suites_premiere-4.pdf" target="_blank" rel="noopener">
-          📄 DS sur les suites
-        </a>
-        <a class="resource-link" href="documents-premiere/DS_suites_premiere_corrige.pdf" target="_blank" rel="noopener">
-          📄 Correction du DS sur les suites
-        </a>
-        <a class="resource-link" href="documents-premiere/corrige_DS_suites_ex4.pdf" target="_blank" rel="noopener">
-          📄 Correction de l'exercice 4 (mal réussi) du DS sur les suites
-        </a>
-        <a class="resource-link" href="documents-premiere/DM_suites.pdf" target="_blank" rel="noopener">
-          📄 DM2 · Suites
-        </a>
-        <a class="resource-link" href="documents-premiere/Corrige_DM_suites.pdf" target="_blank" rel="noopener">
-          📄 Correction du DM2 sur les suites
-        </a>
-        <a class="resource-link" href="documents-premiere/DM_nombre_derive.pdf" target="_blank" rel="noopener">
-          📄 DM3 sur la notion de nombre dérivé, tangente, taux d'accroissement.
-        </a>
-        
-        
+        <a class="resource-link" href="documents-premiere/interro1.pdf" target="_blank" rel="noopener">📄 Interrogation n°1</a>
+        <a class="resource-link" href="documents-premiere/correctioninterro1.pdf" target="_blank" rel="noopener">📄 Correction de l’interrogation n°1</a>
+        <a class="resource-link" href="documents-premiere/interro_1ere.pdf" target="_blank" rel="noopener">📄 Interrogation n°2</a>
+        <a class="resource-link" href="documents-premiere/corri.pdf" target="_blank" rel="noopener">📄 Correction de l’interrogation n°2</a>
+        <a class="resource-link" href="documents-premiere/DS3.pdf" target="_blank" rel="noopener">📄 DS1 · Second degré</a>
+        <a class="resource-link" href="documents-premiere/correction17.pdf" target="_blank" rel="noopener">📄 Correction du DS1</a>
+        <a class="resource-link" href="documents-premiere/DS_suites_premiere-4.pdf" target="_blank" rel="noopener">📄 DS sur les suites</a>
+        <a class="resource-link" href="documents-premiere/DS_suites_premiere_corrige.pdf" target="_blank" rel="noopener">📄 Correction du DS sur les suites</a>
+        <a class="resource-link" href="documents-premiere/corrige_DS_suites_ex4.pdf" target="_blank" rel="noopener">📄 Correction de l’exercice 4 du DS sur les suites</a>
+        <a class="resource-link" href="documents-premiere/DM_suites.pdf" target="_blank" rel="noopener">📄 DM2 · Suites</a>
+        <a class="resource-link" href="documents-premiere/Corrige_DM_suites.pdf" target="_blank" rel="noopener">📄 Correction du DM2 sur les suites</a>
+        <a class="resource-link" href="documents-premiere/DM_nombre_derive.pdf" target="_blank" rel="noopener">📄 DM3 · Nombre dérivé, tangente et taux d’accroissement</a>
       </div>
     </section>
 
@@ -303,19 +348,10 @@
       <h2>Vidéos</h2>
 
       <div class="resource-list">
-        <a
-          class="resource-link"
-          href="https://www.youtube.com/watch?v=XkLwyARpjd0&amp;t=16s"
-          target="_blank"
-          rel="noopener">
+        <a class="resource-link" href="https://www.youtube.com/watch?v=XkLwyARpjd0&amp;t=16s" target="_blank" rel="noopener">
           ▶️ Canonisation du second degré · exemples
         </a>
-
-        <a
-          class="resource-link"
-          href="https://www.youtube.com/watch?v=mqQ6YLFjoJ0"
-          target="_blank"
-          rel="noopener">
+        <a class="resource-link" href="https://www.youtube.com/watch?v=mqQ6YLFjoJ0" target="_blank" rel="noopener">
           ▶️ Canonisation du second degré · démonstration
         </a>
       </div>
