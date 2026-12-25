@@ -60,8 +60,16 @@
 
     .hero {
       max-width: 1100px;
+      min-height: 300px;
       margin: auto;
-      padding: 48px 24px 54px;
+      padding: 38px 24px;
+      display: flex;
+      align-items: center;
+      gap: 34px;
+    }
+
+    .hero-copy {
+      flex: 0 0 42%;
     }
 
     .eyebrow {
@@ -83,15 +91,53 @@
 
     .hero h1 {
       color: white;
-      font-size: clamp(2.7rem, 7vw, 4.8rem);
+      font-size: clamp(2.7rem, 6vw, 4.5rem);
       letter-spacing: -0.05em;
     }
 
     .hero-intro {
-      max-width: 720px;
+      max-width: 520px;
       margin: 16px 0 0;
       color: #e6f1f6;
       font-size: 1.08rem;
+    }
+
+    .header-portraits {
+      display: flex;
+      flex: 1;
+      align-items: center;
+      justify-content: space-around;
+      gap: 24px;
+    }
+
+    .header-person {
+      flex: 1;
+      max-width: 220px;
+      color: white;
+      text-align: center;
+      font-size: 0.95rem;
+      line-height: 1.35;
+    }
+
+    .header-person img {
+      display: block;
+      width: min(15vw, 170px);
+      height: min(15vw, 170px);
+      min-width: 120px;
+      min-height: 120px;
+      margin: 0 auto 10px;
+      border: 3px solid #ffffffc9;
+      border-radius: 22px;
+      object-fit: cover;
+      object-position: top;
+      box-shadow: 0 8px 20px #102b4638;
+    }
+
+    .header-person span {
+      display: block;
+      margin-top: 4px;
+      color: #d8edf8;
+      font-size: 0.85rem;
     }
 
     main {
@@ -171,8 +217,8 @@
 
     .contact {
       margin: 20px 0 0;
-      text-align: center;
       color: #536978;
+      text-align: center;
     }
 
     .contact a {
@@ -266,6 +312,28 @@
     }
 
     @media (max-width: 760px) {
+      .hero {
+        min-height: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 24px;
+      }
+
+      .hero-copy {
+        flex-basis: auto;
+      }
+
+      .header-portraits {
+        justify-content: space-around;
+      }
+
+      .header-person img {
+        width: min(30vw, 150px);
+        height: min(30vw, 150px);
+        min-width: 100px;
+        min-height: 100px;
+      }
+
       .class-grid {
         grid-template-columns: 1fr;
       }
@@ -277,7 +345,23 @@
 
     @media (max-width: 600px) {
       .hero {
-        padding: 38px 20px 44px;
+        padding: 30px 18px 38px;
+      }
+
+      .header-portraits {
+        gap: 10px;
+      }
+
+      .header-person {
+        font-size: 0.82rem;
+      }
+
+      .header-person img {
+        width: min(34vw, 130px);
+        height: min(34vw, 130px);
+        min-width: 0;
+        min-height: 0;
+        border-radius: 16px;
       }
 
       main {
@@ -319,13 +403,33 @@
 
   <header>
     <div class="hero">
-      <p class="eyebrow">Site de mathématiques</p>
-      <h1>Cahier de texte</h1>
-      <p class="hero-intro">
-        Bienvenue sur le site de M. Redon. Vous trouverez ici le travail à faire
-        pour les prochaines séances, ainsi que des liens et des documents utiles
-        pour vos cours de mathématiques.
-      </p>
+      <div class="hero-copy">
+        <p class="eyebrow">Site de mathématiques</p>
+        <h1>Cahier de texte</h1>
+        <p class="hero-intro">
+          Bienvenue sur le site de M. Redon. Vous trouverez ici le travail à faire
+          pour les prochaines séances, ainsi que des liens et des documents utiles
+          pour vos cours de mathématiques.
+        </p>
+      </div>
+
+      <div class="header-portraits">
+        <div class="header-person">
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Germain.jpeg"
+            alt="Portrait de Sophie Germain">
+          <b>Sophie Germain</b>
+          <span>1776–1831</span>
+        </div>
+
+        <div class="header-person">
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Friedrich_Gauss.jpg"
+            alt="Portrait de Carl Friedrich Gauss">
+          <b>Carl Friedrich Gauss</b>
+          <span>1777–1855</span>
+        </div>
+      </div>
     </div>
   </header>
 
@@ -385,14 +489,14 @@
           <p class="video-title">▶ Regarder la vidéo 1</p>
         </a>
 
-         <a
+        <a
           class="video-card"
           href="https://www.youtube.com/shorts/QWdJXw2uZa4"
           target="_blank"
           rel="noopener noreferrer">
           <img
             src="https://img.youtube.com/vi/QWdJXw2uZa4/0.jpg"
-            alt="Miniature de la première vidéo"
+            alt="Miniature de la deuxième vidéo"
             loading="lazy">
           <p class="video-title">▶ Regarder la vidéo 2</p>
         </a>
@@ -404,7 +508,7 @@
           rel="noopener noreferrer">
           <img
             src="https://img.youtube.com/vi/X_oNSIt19Mc/0.jpg"
-            alt="Miniature de la deuxième vidéo"
+            alt="Miniature de la troisième vidéo"
             loading="lazy">
           <p class="video-title">▶ Regarder la vidéo 3</p>
         </a>
