@@ -54,10 +54,19 @@
       background: linear-gradient(120deg, #245b82, #347ba0);
     }
 
-    .hero {
-      max-width: 1000px;
+    .header-inner {
+      max-width: 1100px;
+      min-height: 250px;
       margin: auto;
-      padding: 38px 24px 44px;
+      padding: 30px 24px;
+      display: flex;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .hero {
+      flex: 0 0 40%;
+      padding: 10px 0;
     }
 
     .eyebrow {
@@ -71,7 +80,7 @@
 
     h1 {
       margin: 0;
-      font-size: clamp(2.4rem, 6vw, 4rem);
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
       line-height: 1.08;
       letter-spacing: -0.04em;
     }
@@ -80,6 +89,44 @@
       margin: 12px 0 0;
       color: #e8f4fa;
       font-size: 1.08rem;
+    }
+
+    .header-portraits {
+      display: flex;
+      flex: 1;
+      align-items: center;
+      justify-content: space-around;
+      gap: 24px;
+    }
+
+    .header-person {
+      flex: 1;
+      max-width: 210px;
+      color: white;
+      text-align: center;
+      font-size: 0.95rem;
+      line-height: 1.35;
+    }
+
+    .header-person img {
+      display: block;
+      width: min(14vw, 155px);
+      height: min(14vw, 155px);
+      min-width: 112px;
+      min-height: 112px;
+      margin: 0 auto 9px;
+      border: 3px solid #ffffffc9;
+      border-radius: 20px;
+      object-fit: cover;
+      object-position: top;
+      box-shadow: 0 8px 20px #18354a30;
+    }
+
+    .header-person span {
+      display: block;
+      margin-top: 4px;
+      color: #d8edf8;
+      font-size: 0.85rem;
     }
 
     main {
@@ -156,13 +203,38 @@
       text-align: center;
     }
 
-    @media (max-width: 600px) {
-      .top {
-        padding: 16px 18px;
+    @media (max-width: 700px) {
+      .header-inner {
+        padding: 26px 20px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
       }
 
       .hero {
-        padding: 30px 20px 36px;
+        flex-basis: auto;
+      }
+
+      .header-portraits {
+        justify-content: space-around;
+        gap: 12px;
+      }
+
+      .header-person {
+        font-size: 0.85rem;
+      }
+
+      .header-person img {
+        width: min(30vw, 130px);
+        height: min(30vw, 130px);
+        min-width: 0;
+        min-height: 0;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .top {
+        padding: 16px 18px;
       }
 
       main {
@@ -186,10 +258,30 @@
   </nav>
 
   <header>
-    <div class="hero">
-      <p class="eyebrow">Cours &amp; ressources</p>
-      <h1>Documents de Seconde</h1>
-      <p>Mathématiques</p>
+    <div class="header-inner">
+      <div class="hero">
+        <p class="eyebrow">Cours &amp; ressources</p>
+        <h1>Documents de Seconde</h1>
+        <p>Mathématiques</p>
+      </div>
+
+      <div class="header-portraits">
+        <div class="header-person">
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Leonhard_Euler.jpg"
+            alt="Portrait de Leonhard Euler">
+          <b>Leonhard Euler</b>
+          <span>1707–1783</span>
+        </div>
+
+        <div class="header-person">
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Georg_Cantor_%28Portr%C3%A4t%29.jpg"
+            alt="Portrait de Georg Cantor">
+          <b>Georg Cantor</b>
+          <span>1845–1918</span>
+        </div>
+      </div>
     </div>
   </header>
 
@@ -284,30 +376,31 @@
         </div>
 
         <div class="chapter">
-          <h3>Chapitre 4: Valeur absolue / Distance entre deux réels</h3>
+          <h3>Chapitre 4 · Valeur absolue et distance entre deux réels</h3>
           <div class="resource-list">
             <a class="resource-link" href="documents-seconde/valeur_absolue.pdf" target="_blank" rel="noopener">
-              📄 Activité représentation graphique de la fonction valeur absolue
+              📄 Activité : représentation graphique de la fonction valeur absolue
             </a>
             <a class="resource-link" href="documents-seconde/Fiche_valeur_absolue_parcours1.pdf" target="_blank" rel="noopener">
-              📄 Activité VA parcours 1
+              📄 Activité valeur absolue · Parcours 1
             </a>
             <a class="resource-link" href="documents-seconde/Corrige_valeur_absolue_parcours1.pdf" target="_blank" rel="noopener">
-              📄 Correction Activité VA parcours 1
+              📄 Correction de l’activité valeur absolue · Parcours 1
             </a>
             <a class="resource-link" href="documents-seconde/Fiche_valeur_absolue_parcours2.pdf" target="_blank" rel="noopener">
-              📄 Activité VA parcours 2
+              📄 Activité valeur absolue · Parcours 2
+            </a>
             <a class="resource-link" href="documents-seconde/Corrige_valeur_absolue_parcours2.pdf" target="_blank" rel="noopener">
-              📄 Correction Activité VA parcours 2
+              📄 Correction de l’activité valeur absolue · Parcours 2
             </a>
             <a class="resource-link" href="documents-seconde/cours_valeur_absolue_seconde.pdf" target="_blank" rel="noopener">
-              📄 Cours Valeur Absolue (cours)
+              📄 Cours sur la valeur absolue
             </a>
           </div>
         </div>
 
         <div class="chapter">
-          <h3>Chapitre 5: Vecteur (2) / coordonnées</h3>
+          <h3>Chapitre 5 · Vecteurs (2) et coordonnées</h3>
           <div class="resource-list">
             <a class="resource-link" href="documents-seconde/Cours_vecteurs_seconde.pdf" target="_blank" rel="noopener">
               📄 Cours
@@ -322,7 +415,7 @@
         </div>
 
         <div class="chapter">
-          <h3>Chapitre 6: Racine Carrée</h3>
+          <h3>Chapitre 6 · Racine carrée</h3>
           <div class="resource-list">
             <a class="resource-link" href="documents-seconde/cours_racines_carrees.pdf" target="_blank" rel="noopener">
               📄 Cours
@@ -335,7 +428,6 @@
             </a>
           </div>
         </div>
-        
       </div>
     </section>
 
@@ -387,9 +479,8 @@
           📄 Interrogation de lecture graphique · Fonctions
         </a>
         <a class="resource-link" href="documents-seconde/Interrogation fonctions seconde.pdf" target="_blank" rel="noopener">
-          📄 Interrogation TV/TS · Fonctions (graph)
+          📄 Interrogation TV/TS · Fonctions (graphique)
         </a>
-        Interrogation fonctions seconde
       </div>
     </section>
 
