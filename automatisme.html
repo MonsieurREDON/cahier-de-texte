@@ -56,9 +56,18 @@
     }
 
     .hero {
-      max-width: 1000px;
+      max-width: 1100px;
+      min-height: 230px;
       margin: auto;
-      padding: 38px 24px 44px;
+      padding: 30px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+    }
+
+    .hero-text {
+      flex: 0 0 34%;
     }
 
     .eyebrow {
@@ -77,10 +86,23 @@
       letter-spacing: -0.04em;
     }
 
-    .hero p:last-child {
+    .hero-text p:last-child {
       margin: 12px 0 0;
       color: #e8f4fa;
       font-size: 1.08rem;
+    }
+
+    .ramanujan-formula {
+      display: block;
+      flex: 1;
+      width: 100%;
+      max-width: 700px;
+      height: auto;
+      max-height: 170px;
+      object-fit: contain;
+      background: white;
+      border-radius: 12px;
+      padding: 12px;
     }
 
     main {
@@ -171,15 +193,27 @@
       background: #e6f6ed;
     }
 
-    .subsection {
-      margin-top: 22px;
-    }
-
     footer {
       margin: 24px 0 0;
       color: #647987;
       font-size: 0.9rem;
       text-align: center;
+    }
+
+    @media (max-width: 700px) {
+      .hero {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .hero-text {
+        flex-basis: auto;
+      }
+
+      .ramanujan-formula {
+        max-height: 120px;
+      }
     }
 
     @media (max-width: 600px) {
@@ -188,7 +222,7 @@
       }
 
       .hero {
-        padding: 30px 20px 36px;
+        padding: 26px 18px 30px;
       }
 
       main {
@@ -213,9 +247,16 @@
 
   <header>
     <div class="hero">
-      <p class="eyebrow">Entraînement</p>
-      <h1>Automatismes</h1>
-      <p>Course aux nombres et calcul mental</p>
+      <div class="hero-text">
+        <p class="eyebrow">Entraînement</p>
+        <h1>Automatismes</h1>
+        <p>Course aux nombres et calcul mental</p>
+      </div>
+
+      <img
+        class="ramanujan-formula"
+        src="documents-seconde/formulrama.png"
+        alt="Formule de Ramanujan pour calculer l’inverse de pi">
     </div>
   </header>
 
@@ -266,7 +307,6 @@
         <a class="resource-link" href="documents-premiere/calc1.png" target="_blank" rel="noopener">📄 CAN 11</a>
         <a class="resource-link" href="documents-premiere/calc2.png" target="_blank" rel="noopener">📄 CAN 12</a>
         <a class="resource-link" href="documents-premiere/calc3.png" target="_blank" rel="noopener">📄 CAN 13</a>
-        
       </div>
     </section>
 
