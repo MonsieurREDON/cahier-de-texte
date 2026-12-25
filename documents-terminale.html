@@ -54,10 +54,19 @@
       color: white;
     }
 
-    .hero {
-      max-width: 1000px;
+    .header-inner {
+      max-width: 1100px;
+      min-height: 250px;
       margin: auto;
-      padding: 38px 24px 44px;
+      padding: 30px 24px;
+      display: flex;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .hero {
+      flex: 0 0 40%;
+      padding: 10px 0;
     }
 
     .eyebrow {
@@ -71,7 +80,7 @@
 
     h1 {
       margin: 0;
-      font-size: clamp(2.4rem, 6vw, 4rem);
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
       line-height: 1.08;
       letter-spacing: -0.04em;
     }
@@ -80,6 +89,44 @@
       margin: 12px 0 0;
       color: #f0fff6;
       font-size: 1.08rem;
+    }
+
+    .header-portraits {
+      display: flex;
+      flex: 1;
+      align-items: center;
+      justify-content: space-around;
+      gap: 24px;
+    }
+
+    .header-person {
+      flex: 1;
+      max-width: 210px;
+      color: white;
+      text-align: center;
+      font-size: 0.95rem;
+      line-height: 1.35;
+    }
+
+    .header-person img {
+      display: block;
+      width: min(14vw, 155px);
+      height: min(14vw, 155px);
+      min-width: 112px;
+      min-height: 112px;
+      margin: 0 auto 9px;
+      border: 3px solid #ffffffc9;
+      border-radius: 20px;
+      object-fit: cover;
+      object-position: top;
+      box-shadow: 0 8px 20px #18354a30;
+    }
+
+    .header-person span {
+      display: block;
+      margin-top: 4px;
+      color: #eafff2;
+      font-size: 0.85rem;
     }
 
     main {
@@ -156,13 +203,38 @@
       text-align: center;
     }
 
-    @media (max-width: 600px) {
-      .top {
-        padding: 16px 18px;
+    @media (max-width: 700px) {
+      .header-inner {
+        padding: 26px 20px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
       }
 
       .hero {
-        padding: 30px 20px 36px;
+        flex-basis: auto;
+      }
+
+      .header-portraits {
+        justify-content: space-around;
+        gap: 12px;
+      }
+
+      .header-person {
+        font-size: 0.85rem;
+      }
+
+      .header-person img {
+        width: min(30vw, 130px);
+        height: min(30vw, 130px);
+        min-width: 0;
+        min-height: 0;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .top {
+        padding: 16px 18px;
       }
 
       main {
@@ -186,10 +258,30 @@
   </nav>
 
   <header>
-    <div class="hero">
-      <p class="eyebrow">Cours &amp; ressources</p>
-      <h1>Documents de Terminale</h1>
-      <p>Option Maths Expertes</p>
+    <div class="header-inner">
+      <div class="hero">
+        <p class="eyebrow">Cours &amp; ressources</p>
+        <h1>Documents de Terminale</h1>
+        <p>Option Maths Expertes</p>
+      </div>
+
+      <div class="header-portraits">
+        <div class="header-person">
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Evariste_Galois.jpg"
+            alt="Portrait d’Évariste Galois">
+          <b>Évariste Galois</b>
+          <span>1811–1832</span>
+        </div>
+
+        <div class="header-person">
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Justin_Sanson_-_Etienne_Bezout.jpg"
+            alt="Statue d’Étienne Bézout">
+          <b>Étienne Bézout</b>
+          <span>1730–1783</span>
+        </div>
+      </div>
     </div>
   </header>
 
@@ -201,6 +293,7 @@
         <a class="resource-link" href="documents-terminale/Programme Option Maths Expertes.pdf" target="_blank" rel="noopener">
           📄 Programme officiel
         </a>
+
         <a class="resource-link" href="documents-terminale/intro_nb_cplx.pdf" target="_blank" rel="noopener">
           📄 Introduction aux nombres complexes
         </a>
@@ -335,9 +428,8 @@
         <a class="resource-link" href="documents-terminale/Devoir_Maison_Complexes.pdf" target="_blank" rel="noopener">
           📄 DM3 · À rendre pour le 4 janvier 2027
         </a>
-        </a>
         <a class="resource-link" href="documents-seconde/interrogation_14_decembre.pdf" target="_blank" rel="noopener">
-          📄 interrogation arithmétique (Bézout)
+          📄 Interrogation d’arithmétique (Bézout)
         </a>
       </div>
     </section>
